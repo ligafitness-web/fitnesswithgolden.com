@@ -4,19 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atracones en premenopausia · Adiós Atracones · Fitness With Golden</title>
-<meta name="claude:search" content="Landing de una sola página para un programa online contra los atracones de comida para mujeres en la premenopausia. Granate y rosa, títulos en Jost como gymfornalutx.com, un ciclo animado con una luz que recorre restricción, atracón, culpa y compensación, cuatro antes y después, pasos para empezar, preguntas frecuentes y botones de WhatsApp.">
+<meta name="claude:search" content="Landing de una sola página para un programa online contra los atracones de comida para mujeres en la premenopausia. Granate y rosa, títulos en letra caligráfica, un ciclo animado con una luz que recorre restricción, atracón, culpa y compensación, cuatro antes y después, pasos para empezar, preguntas frecuentes y botones de WhatsApp.">
 <meta name="description" content="Adiós Atracones: programa online para dejar los atracones en la premenopausia, sin dietas estrictas y con psicóloga en el equipo.">
+<link rel="preload" href="fonts/parisienne.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Jost;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/jost.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Parisienne;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/parisienne.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{--r:#460013;--p:#FFD4EE;--w:#fff;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--p);color:var(--r);font:17px/1.65 Inter,'Helvetica Neue',Arial,sans-serif;letter-spacing:-.01em;overflow-x:clip}
-h1,h2,h3{font-family:Jost,'Helvetica Neue',Arial,sans-serif;font-weight:500;letter-spacing:-.02em;text-wrap:balance;margin:0}
-h2{font-size:clamp(34px,4.6vw,56px);line-height:1.04}
+h1,h2,h3{font-family:Parisienne,'Snell Roundhand','Apple Chancery',cursive;font-weight:400;letter-spacing:0;font-synthesis:none;text-wrap:balance;margin:0}
+h2{font-size:clamp(42px,5.4vw,70px);line-height:1.15}
 p,li{text-wrap:pretty}
 a{color:inherit}
 :focus-visible{outline:3px solid currentColor;outline-offset:4px}
@@ -31,7 +33,7 @@ section{padding:clamp(76px,9vw,120px) 0}
 .dk .btn:hover{box-shadow:0 14px 30px -14px rgba(255,212,238,.6)}
 .btn svg{width:20px;height:20px;flex:none}
 .note{margin-top:14px;font-size:14px;opacity:.85}
-.serif{font-family:Jost,'Helvetica Neue',Arial,sans-serif;font-weight:500;letter-spacing:-.02em}
+.script{font-family:Parisienne,'Snell Roundhand','Apple Chancery',cursive;font-weight:400;letter-spacing:0;font-synthesis:none}
 
 /* menú */
 nav{position:sticky;top:0;z-index:20;background:var(--r);color:var(--p);border-bottom:1px solid rgba(255,212,238,.18)}
@@ -47,7 +49,7 @@ nav .btn{padding:10px 18px;font-size:14px}
 /* inicio */
 .hero{padding-top:clamp(48px,7vw,88px)}
 .hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(34px,4.6vw,64px);line-height:1.04;font-weight:600;text-transform:uppercase;letter-spacing:-.02em;hyphens:manual}
+.hero h1{font-size:clamp(50px,6.6vw,94px);line-height:1.08;hyphens:manual}
 .hero .tag{margin:26px 0 0;font-size:14px;font-weight:600;letter-spacing:.22em}
 .hero .lead{margin:10px 0 0;font-size:clamp(19px,1.7vw,22px);line-height:1.45;font-weight:500;color:var(--w)}
 .hero .btn{margin-top:32px}
@@ -76,7 +78,7 @@ nav .btn{padding:10px 18px;font-size:14px}
 .giro{position:absolute;inset:19%;animation:giro 9s linear infinite}
 .estela{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(255,212,238,0) 0deg 230deg,rgba(255,212,238,.9) 360deg);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px))}
 .cabeza{position:absolute;left:50%;top:1px;width:14px;height:14px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 0 10px 3px var(--p),0 0 28px 10px rgba(255,212,238,.5)}
-.centro{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;text-align:center;white-space:nowrap;font-size:clamp(17px,1.6vw,21px);line-height:1.25}
+.centro{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;text-align:center;white-space:nowrap;font-size:clamp(21px,2.1vw,27px);line-height:1.2}
 .nodo{position:absolute;transform:translate(-50%,-50%);padding:9px 15px;border:2px solid var(--p);border-radius:999px;background:var(--r);color:var(--p);font-family:Jost,sans-serif;font-size:clamp(13px,3.4vw,17px);line-height:1.2;font-weight:600;white-space:nowrap;animation:brilla 9s linear infinite}
 @keyframes giro{to{transform:rotate(360deg)}}
 @keyframes brilla{0%,100%{background:#FFD4EE;color:#460013;box-shadow:0 0 30px 6px rgba(255,212,238,.55)}14%,86%{background:#460013;color:#FFD4EE;box-shadow:0 0 0 0 rgba(255,212,238,0)}}
@@ -84,7 +86,7 @@ nav .btn{padding:10px 18px;font-size:14px}
 .fases{flex:1 1 420px;max-width:560px;display:flex;flex-direction:column;gap:26px}
 .fase{display:flex;gap:18px;align-items:flex-start}
 .fase .m{flex:none;width:14px;height:14px;margin-top:9px;border:2px solid var(--p);animation:marca 9s linear infinite}
-.fase h3{font-size:24px;line-height:1.25;margin:0 0 4px;color:var(--w);letter-spacing:-.01em}
+.fase h3{font-size:32px;line-height:1.2;margin:0 0 2px;color:var(--w)}
 .fase p{margin:0}
 .remate{margin:clamp(48px,5vw,72px) auto 0;max-width:720px;font-size:19px;line-height:1.55;font-weight:600;color:var(--w)}
 
@@ -94,8 +96,8 @@ nav .btn{padding:10px 18px;font-size:14px}
 .pil article+article{border-left:1.5px solid var(--r)}
 @media(max-width:1100px){.pil article:nth-child(3){border-left:0}}
 @media(max-width:560px){.pil article+article{border-left:0}}
-.pil .L{font-family:Jost,sans-serif;font-weight:600;font-size:60px;line-height:1}
-.pil h3{font-size:24px;line-height:1.25;margin:14px 0 12px;letter-spacing:-.01em}
+.pil .L{font-family:Parisienne,'Snell Roundhand','Apple Chancery',cursive;font-weight:400;letter-spacing:0;font-synthesis:none;font-size:84px;line-height:1}
+.pil h3{font-size:34px;line-height:1.2;margin:10px 0 10px}
 .pil p{margin:0;font-size:15.5px}
 .incl{margin-top:44px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .incl span{background:var(--r);color:var(--p);font-size:14px;font-weight:500;padding:8px 16px;border-radius:999px}
@@ -109,8 +111,8 @@ nav .btn{padding:10px 18px;font-size:14px}
 .yo .w{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,80px);align-items:start}
 .yo h2{margin-bottom:28px}
 .yo p{margin:0 0 16px}
-.yo .q{margin-top:28px;font-size:clamp(24px,2.4vw,30px);line-height:1.25;color:var(--w)}
-.yo .sig{font-size:30px;margin:10px 0 0}
+.yo .q{margin-top:28px;font-size:clamp(32px,3.2vw,40px);line-height:1.25;color:var(--w)}
+.yo .sig{font-size:48px;margin:6px 0 0}
 @media(max-width:820px){.yo .w{grid-template-columns:1fr}.yo .foto{max-width:440px}}
 
 /* pasos */
@@ -133,7 +135,7 @@ details[open] summary::after{transform:rotate(45deg)}
 details p{margin:0 0 22px;font-size:16px;max-width:620px}
 
 /* cierre */
-.fin h2{font-size:clamp(38px,5.4vw,68px);line-height:1.05}
+.fin h2{font-size:clamp(46px,6.6vw,86px);line-height:1.1}
 .fin .sub{margin-bottom:36px}
 footer{background:var(--r);color:var(--p);font-size:14px;padding:34px 0 96px}
 footer .w{display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between;align-items:center}
@@ -200,7 +202,7 @@ footer p{margin:0;opacity:.85;max-width:520px}
 <div class="aro"></div>
 <svg class="flechas" viewBox="0 0 100 100" fill="none" stroke="#FFD4EE" stroke-opacity=".75" stroke-width=".6" stroke-linecap="round" stroke-linejoin="round"><path d="M72.20 25.68L72.84 29.00L69.52 28.36M74.32 72.20L71.00 72.84L71.64 69.52M27.80 74.32L27.16 71.00L30.48 71.64M25.68 27.80L29.00 27.16L28.36 30.48"/></svg>
 <div class="giro"><div class="estela"></div><span class="cabeza"></span></div>
-<p class="centro serif">y vuelta<br>a empezar</p>
+<p class="centro script">y vuelta<br>a empezar</p>
 <span class="nodo" style="left:50%;top:19%;animation-delay:0s">Restricción</span>
 <span class="nodo" style="left:81%;top:50%;animation-delay:-6.75s">Atracón</span>
 <span class="nodo" style="left:50%;top:81%;animation-delay:-4.5s">Culpa</span>
@@ -261,8 +263,8 @@ footer p{margin:0;opacity:.85;max-width:520px}
 <p>Pero al poco tiempo empezaron los atracones. Me entraban unas ganas de comer enormes y no paraba hasta que me dolía el estómago. Luego venían la culpa y el «mañana lo compenso». Así estuve varios años, sin entender por qué no conseguía salir.</p>
 <p>Me costó mucho, pero con terapia, formándome y aprendiendo a escucharme, cambié mi relación con la comida y con mi cuerpo.</p>
 <p>Hoy soy entrenadora online y ayudo a mujeres a cambiar su físico sin pelearse con la comida. Y como sé que en la premenopausia todo se complica un poco más, he adaptado Adiós Atracones a esta etapa.</p>
-<p class="q serif">No quiero que ninguna mujer pase por lo que pasé yo.</p>
-<p class="sig serif">Mariam</p>
+<p class="q script">No quiero que ninguna mujer pase por lo que pasé yo.</p>
+<p class="sig script">Mariam</p>
 </div>
 </div>
 </section>
