@@ -6,18 +6,18 @@
 <title>Atracones en premenopausia · Adiós Atracones · Fitness With Golden</title>
 <meta name="claude:search" content="Landing de una sola página para un programa online contra los atracones de comida para mujeres en la premenopausia. Granate y rosa, títulos en serif cursiva, un ciclo animado con una luz que recorre restricción, atracón, culpa y compensación, cuatro antes y después, pasos para empezar, preguntas frecuentes y botones de WhatsApp.">
 <meta name="description" content="Adiós Atracones: programa online para dejar los atracones en la premenopausia, sin dietas estrictas y con psicóloga en el equipo.">
-<link rel="preload" href="fonts/playfair-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/noto-serif-display-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Jost;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/jost.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400 700;font-display:swap;src:url(fonts/playfair-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Noto Serif Display';font-style:italic;font-weight:300 700;font-display:swap;src:url(fonts/noto-serif-display-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{--r:#460013;--p:#FFD4EE;--w:#fff;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--p);color:var(--r);font:17px/1.65 Inter,'Helvetica Neue',Arial,sans-serif;letter-spacing:-.01em;overflow-x:clip}
-h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;font-synthesis:none;text-wrap:balance;margin:0}
+h1,h2,h3{font-family:'Noto Serif Display',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;font-synthesis:none;text-wrap:balance;margin:0}
 h2{font-size:clamp(36px,5vw,62px);line-height:1.06}
 p,li{text-wrap:pretty}
 a{color:inherit}
@@ -33,7 +33,7 @@ section{padding:clamp(76px,9vw,120px) 0}
 .dk .btn:hover{box-shadow:0 14px 30px -14px rgba(255,212,238,.6)}
 .btn svg{width:20px;height:20px;flex:none}
 .note{margin-top:14px;font-size:14px;opacity:.85}
-.serif{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;font-synthesis:none}
+.serif{font-family:'Noto Serif Display',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;font-synthesis:none}
 
 /* menú */
 nav{position:sticky;top:0;z-index:20;background:var(--r);color:var(--p);border-bottom:1px solid rgba(255,212,238,.18)}
@@ -49,7 +49,7 @@ nav .btn{padding:10px 18px;font-size:14px}
 /* inicio */
 .hero{padding-top:clamp(48px,7vw,88px)}
 .hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(36px,5vw,68px);line-height:1.04;text-transform:uppercase;letter-spacing:.01em;font-weight:500;hyphens:manual}
+.hero h1{font-size:clamp(min(36px,9.8vw),5vw,60px);line-height:1.04;text-transform:uppercase;letter-spacing:.01em;font-weight:500;hyphens:manual}
 .hero .tag{margin:26px 0 0;font-size:14px;font-weight:600;letter-spacing:.22em}
 .hero .lead{margin:10px 0 0;font-size:clamp(19px,1.7vw,22px);line-height:1.45;font-weight:500;color:var(--w)}
 .hero .btn{margin-top:32px}
@@ -65,7 +65,7 @@ nav .btn{padding:10px 18px;font-size:14px}
 .card{border:1.5px solid var(--r);padding:28px 28px 30px;transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-5px);box-shadow:0 20px 32px -22px rgba(70,0,19,.7)}
 .card:nth-child(odd){background:var(--r);color:var(--p)}
-.card b{display:block;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;font-synthesis:none;font-size:25px;line-height:1.2;margin-bottom:10px}
+.card b{display:block;font-family:'Noto Serif Display',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;font-synthesis:none;font-size:25px;line-height:1.2;margin-bottom:10px}
 .card p{margin:0;font-size:16px}
 
 /* bucle */
@@ -96,7 +96,7 @@ nav .btn{padding:10px 18px;font-size:14px}
 .pil article+article{border-left:1.5px solid var(--r)}
 @media(max-width:1100px){.pil article:nth-child(3){border-left:0}}
 @media(max-width:560px){.pil article+article{border-left:0}}
-.pil .L{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;font-synthesis:none;font-size:68px;line-height:1}
+.pil .L{font-family:'Noto Serif Display',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;font-synthesis:none;font-size:68px;line-height:1}
 .pil h3{font-size:27px;line-height:1.2;margin:14px 0 12px}
 .pil p{margin:0;font-size:15.5px}
 .incl{margin-top:44px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
