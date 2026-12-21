@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adiós Atracones en la premenopausia: Mariam, Fitness With Golden</title>
-<meta name="claude:search" content="Landing de una sola página para un programa online contra los atracones de comida pensado para mujeres en la premenopausia. Tonos granate y rosa, titulares en cursiva serif, carrusel de antes y después, método en cuatro pilares, pasos para empezar, preguntas frecuentes y botones de contacto por WhatsApp.">
-<meta name="description" content="Programa online Adiós Atracones para mujeres en la premenopausia: entrenamiento de fuerza, nutrición flexible, psicóloga en el equipo y seguimiento semanal.">
+<title>Atracones en premenopausia · Adiós Atracones · Fitness With Golden</title>
+<meta name="claude:search" content="Landing de una sola página para un programa online contra los atracones de comida para mujeres en la premenopausia. Granate y rosa, titulares en Jost, un ciclo animado con una luz que recorre restricción, atracón, culpa y compensación, cuatro antes y después, pasos para empezar, preguntas frecuentes y botones de WhatsApp.">
+<meta name="description" content="Adiós Atracones: programa online para dejar los atracones en la premenopausia, sin dietas estrictas y con psicóloga en el equipo.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Jost:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,400&display=swap">
 <style>
 :root{--r:#460013;--p:#FFD4EE;--w:#fff;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--p);color:var(--r);font:17px/1.65 Montserrat,'Helvetica Neue',Arial,sans-serif;letter-spacing:-.02em;overflow-x:clip}
-h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;text-wrap:balance;margin:0}
-h2{font-size:clamp(36px,5vw,62px);line-height:1.05}
+body{margin:0;background:var(--p);color:var(--r);font:17px/1.65 Inter,'Helvetica Neue',Arial,sans-serif;letter-spacing:-.01em;overflow-x:clip}
+h1,h2,h3{font-family:Jost,'Helvetica Neue',Arial,sans-serif;font-weight:500;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.6vw,56px);line-height:1.08}
 p,li{text-wrap:pretty}
 a{color:inherit}
 :focus-visible{outline:3px solid currentColor;outline-offset:4px}
@@ -23,16 +23,18 @@ section{padding:clamp(76px,9vw,120px) 0}
 .dk{background:var(--r);color:var(--p)}
 .c{text-align:center}
 .sub{margin:16px auto 0;max-width:640px;font-size:18px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--r);color:var(--p);text-decoration:none;font-weight:600;font-size:17px;line-height:1.2;padding:19px 34px;border-radius:999px;transition:transform .15s,box-shadow .15s}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--r);color:var(--p);text-decoration:none;font-weight:600;font-size:16px;line-height:1.2;padding:19px 32px;border-radius:999px;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 14px 26px -16px rgba(70,0,19,.75)}
 .dk .btn{background:var(--p);color:var(--r)}
+.dk .btn:hover{box-shadow:0 14px 30px -14px rgba(255,212,238,.6)}
 .btn svg{width:20px;height:20px;flex:none}
 .note{margin-top:14px;font-size:14px;opacity:.85}
+.serif{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0}
 
-/* nav */
-nav{position:sticky;top:0;z-index:20;background:var(--r);color:var(--p)}
+/* menú */
+nav{position:sticky;top:0;z-index:20;background:var(--r);color:var(--p);border-bottom:1px solid rgba(255,212,238,.18)}
 nav .w{display:flex;align-items:center;gap:24px;height:64px}
-.logo{font-size:13px;letter-spacing:.24em;font-weight:500;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo{font-family:Jost,sans-serif;font-size:14px;letter-spacing:.24em;font-weight:500;text-decoration:none;margin-right:auto;white-space:nowrap}
 .logo b{font-weight:700}
 .links{display:flex;gap:22px;font-size:14px;font-weight:500}
 .links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
@@ -40,76 +42,86 @@ nav .btn{padding:10px 18px;font-size:14px}
 @media(max-width:860px){.links{display:none}}
 @media(max-width:420px){nav .btn span{display:none}nav .btn{padding:10px}}
 
-/* hero */
+/* inicio */
 .hero{padding-top:clamp(48px,7vw,88px)}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(44px,6.6vw,92px);line-height:.98}
-.hero .lead{margin:24px 0 0;font-size:clamp(18px,1.6vw,21px);font-weight:600;line-height:1.45}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,64px);line-height:1;font-weight:600;text-transform:uppercase;letter-spacing:0;hyphens:manual}
+.hero .tag{margin:26px 0 0;font-size:14px;font-weight:600;letter-spacing:.22em}
+.hero .lead{margin:10px 0 0;font-size:clamp(19px,1.7vw,22px);line-height:1.45;font-weight:500;color:var(--w)}
 .hero .btn{margin-top:32px}
-.hero ul{list-style:none;margin:30px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:15px;font-weight:500}
-.hero li{display:flex;align-items:center;gap:9px}.hero li::before{content:"";width:8px;height:8px;background:var(--r);flex:none}
+.hero ul{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:15px;font-weight:500}
+.hero li{display:flex;align-items:center;gap:9px}.hero li::before{content:"";width:8px;height:8px;background:var(--p);flex:none}
 .hero figure{margin:0;position:relative}
-.hero img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
-.hero figcaption{position:absolute;left:-14px;bottom:24px;background:var(--r);color:var(--p);padding:12px 18px;font-size:14px;font-weight:600;line-height:1.3}
-@media(max-width:820px){.hero .w{grid-template-columns:1fr}.hero figure{max-width:420px;margin:0 auto}.hero figcaption{left:0}}
+.foto{display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 0}
+.hero figcaption{position:absolute;left:-14px;bottom:24px;background:var(--p);color:var(--r);padding:12px 18px;font-size:14px;font-weight:600;line-height:1.3}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}.hero figure{max-width:440px;margin:0 auto;width:100%}.hero figcaption{left:0}}
 
 /* te suena */
 .grid3{margin-top:clamp(36px,4vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
-.card{border:1.5px solid var(--r);padding:30px 28px 32px;transition:transform .25s,box-shadow .25s}
+.card{border:1.5px solid var(--r);padding:28px 28px 30px;transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-5px);box-shadow:0 20px 32px -22px rgba(70,0,19,.7)}
-.card.f{background:var(--r);color:var(--p)}
-.card b{display:block;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400;font-size:25px;line-height:1.2;margin-bottom:10px;letter-spacing:0}
+.card:nth-child(odd){background:var(--r);color:var(--p)}
+.card b{display:block;font-family:Jost,sans-serif;font-weight:600;font-size:22px;line-height:1.2;margin-bottom:10px;letter-spacing:0}
 .card p{margin:0;font-size:16px}
 
-/* problema */
-.prob h2{max-width:900px;margin:0 auto}
-.prob .big{margin:34px auto 0;max-width:780px;font-size:clamp(19px,1.9vw,23px);line-height:1.55}
-.prob .big strong{color:var(--w);font-weight:600}
-.loop{margin:48px auto 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 8px;font-weight:600;font-size:15px}
-.loop span{border:2px solid var(--p);border-radius:999px;padding:8px 16px}
-.loop i{font-style:normal;opacity:.6}
+/* bucle */
+.intro{margin:22px auto 0;max-width:760px;font-size:clamp(18px,1.7vw,21px);line-height:1.6}
+.bucle{display:flex;flex-wrap:wrap;gap:44px 72px;align-items:center;margin-top:clamp(40px,5vw,68px)}
+.bucle>.izq{flex:1 1 340px;display:flex;justify-content:center}
+.anillo{position:relative;width:100%;max-width:470px;aspect-ratio:1}
+.aro{position:absolute;inset:19%;border:2px solid rgba(255,212,238,.28);border-radius:50%}
+.flechas{position:absolute;inset:0;width:100%;height:100%}
+.giro{position:absolute;inset:19%;animation:giro 9s linear infinite}
+.estela{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(255,212,238,0) 0deg 230deg,rgba(255,212,238,.9) 360deg);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px))}
+.cabeza{position:absolute;left:50%;top:1px;width:14px;height:14px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 0 10px 3px var(--p),0 0 28px 10px rgba(255,212,238,.5)}
+.centro{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;text-align:center;white-space:nowrap;font-size:clamp(17px,1.6vw,21px);line-height:1.25}
+.nodo{position:absolute;transform:translate(-50%,-50%);padding:9px 15px;border:2px solid var(--p);border-radius:999px;background:var(--r);color:var(--p);font-family:Jost,sans-serif;font-size:clamp(13px,3.4vw,17px);line-height:1.2;font-weight:600;white-space:nowrap;animation:brilla 9s linear infinite}
+@keyframes giro{to{transform:rotate(360deg)}}
+@keyframes brilla{0%,100%{background:#FFD4EE;color:#460013;box-shadow:0 0 30px 6px rgba(255,212,238,.55)}14%,86%{background:#460013;color:#FFD4EE;box-shadow:0 0 0 0 rgba(255,212,238,0)}}
+@keyframes marca{0%,100%{background:#FFD4EE;box-shadow:0 0 14px 3px rgba(255,212,238,.6)}14%,86%{background:transparent;box-shadow:0 0 0 0 rgba(255,212,238,0)}}
+.fases{flex:1 1 420px;max-width:560px;display:flex;flex-direction:column;gap:26px}
+.fase{display:flex;gap:18px;align-items:flex-start}
+.fase .m{flex:none;width:14px;height:14px;margin-top:9px;border:2px solid var(--p);animation:marca 9s linear infinite}
+.fase h3{font-size:24px;line-height:1.25;margin:0 0 4px;color:var(--w)}
+.fase p{margin:0}
+.remate{margin:clamp(48px,5vw,72px) auto 0;max-width:720px;font-size:19px;line-height:1.55;font-weight:600;color:var(--w)}
 
-/* metodo */
-.pil{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:0;border-top:1.5px solid var(--r)}
+/* método */
+.pil{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));border-top:1.5px solid var(--r)}
 .pil article{padding:30px 26px 34px;border-bottom:1.5px solid var(--r)}
 .pil article+article{border-left:1.5px solid var(--r)}
 @media(max-width:1100px){.pil article:nth-child(3){border-left:0}}
 @media(max-width:560px){.pil article+article{border-left:0}}
-.pil .L{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:64px;line-height:1}
-.pil h3{font-size:26px;line-height:1.15;margin:14px 0 12px}
-.pil .k{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0 0 4px}
+.pil .L{font-family:Jost,sans-serif;font-weight:600;font-size:60px;line-height:1}
+.pil h3{font-size:26px;line-height:1.15;margin:14px 0 12px;font-weight:600}
 .pil p{margin:0;font-size:15.5px}
 .incl{margin-top:44px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .incl span{background:var(--r);color:var(--p);font-size:14px;font-weight:500;padding:8px 16px;border-radius:999px}
 
 /* resultados */
-.carril{margin-top:clamp(32px,3.6vw,48px);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
-.pista{display:flex;gap:14px;width:max-content;padding-right:14px;animation:desliza 120s linear infinite}
-.carril:hover .pista{animation-play-state:paused}
-@keyframes desliza{to{transform:translateX(-50%)}}
-.caso{display:block;flex:none;height:clamp(240px,27vw,360px);width:auto;aspect-ratio:27/32;object-fit:cover;border-radius:4px}
+.antes{margin-top:clamp(32px,3.6vw,48px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.antes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.antes img{display:block;width:100%;aspect-ratio:600/711;object-fit:cover;border-radius:4px}
 
-/* sobre mi */
-.yo .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px);align-items:start}
-.yo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+/* sobre mí */
+.yo .w{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,80px);align-items:start}
 .yo h2{margin-bottom:28px}
 .yo p{margin:0 0 16px}
-.yo .q{margin-top:28px;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:clamp(23px,2.3vw,29px);line-height:1.3;letter-spacing:0;color:var(--w)}
-.yo .sig{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:36px;margin:10px 0 0}
-@media(max-width:820px){.yo .w{grid-template-columns:1fr}.yo img{max-width:420px}}
+.yo .q{margin-top:28px;font-size:clamp(24px,2.4vw,30px);line-height:1.3;color:var(--w)}
+.yo .sig{font-size:36px;margin:10px 0 0}
+@media(max-width:820px){.yo .w{grid-template-columns:1fr}.yo .foto{max-width:440px}}
 
 /* pasos */
-.steps{margin:clamp(40px,5vw,60px) 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:28px;counter-reset:s}
+.steps{margin:clamp(40px,5vw,60px) 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:28px;counter-reset:s;text-align:left}
 .steps li{counter-increment:s;border-top:1.5px solid var(--r);padding-top:20px}
-.steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--r);color:var(--p);font-weight:700;margin-bottom:16px}
-.steps b{display:block;font-size:18px;margin-bottom:6px}
+.steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--r);color:var(--p);font-family:Jost,sans-serif;font-weight:600;font-size:18px;margin-bottom:16px}
+.steps b{display:block;font-family:Jost,sans-serif;font-weight:600;font-size:20px;margin-bottom:6px}
 .steps p{margin:0;font-size:15.5px}
 .info{margin:44px auto 0;max-width:620px;font-size:14px;border:1.5px solid var(--r);padding:14px 18px;text-align:left}
 
-/* faq */
+/* preguntas */
 .faq .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
 @media(max-width:820px){.faq .w{grid-template-columns:1fr}}
-.faq h2{position:sticky;top:96px}
 .faq .hint{margin:18px 0 0;font-size:16px}
 details{border-bottom:1px solid rgba(255,212,238,.3)}
 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;padding:22px 0;font-weight:600;font-size:17px;line-height:1.4}
@@ -118,18 +130,20 @@ summary::after{content:"+";flex:none;width:30px;height:30px;border:1.5px solid v
 details[open] summary::after{transform:rotate(45deg)}
 details p{margin:0 0 22px;font-size:16px;max-width:620px}
 
-/* final */
-.fin h2{font-size:clamp(40px,5.6vw,72px);line-height:1.04}
+/* cierre */
+.fin h2{font-size:clamp(38px,5.4vw,68px);line-height:1.05}
 .fin .sub{margin-bottom:36px}
 footer{background:var(--r);color:var(--p);font-size:14px;padding:34px 0 96px}
 footer .w{display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between;align-items:center}
 footer p{margin:0;opacity:.85;max-width:520px}
 
-/* barra fija movil */
-.fix{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;justify-content:center}
-.fix .btn{width:100%;justify-content:center;box-shadow:0 10px 30px -10px rgba(70,0,19,.8)}
+/* botón fijo en móvil */
+.fix{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;transition:opacity .2s,transform .2s}
+.fix.off{opacity:0;transform:translateY(16px);pointer-events:none}
+.fix .btn{width:100%;justify-content:center;background:var(--p);color:var(--r);border:2px solid var(--r);box-shadow:0 10px 30px -10px rgba(70,0,19,.8)}
 @media(max-width:700px){.fix{display:flex}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pista{animation:none}.carril{overflow-x:auto}.btn,.card{transition:none}}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.giro{display:none}.nodo,.fase .m{animation:none}.btn,.card{transition:none}}
 </style>
 </head>
 <body>
@@ -137,101 +151,131 @@ footer p{margin:0;opacity:.85;max-width:520px}
 <nav>
 <div class="w">
 <a class="logo" href="#inicio">FITNESS WITH <b>GOLDEN</b></a>
-<div class="links"><a href="#metodo">El método</a><a href="#resultados">Resultados</a><a href="#mariam">Sobre mí</a><a href="#preguntas">Preguntas</a></div>
-<a class="btn wa" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/></svg><span>Quiero información</span></a>
+<div class="links"><a href="#metodo">El programa</a><a href="#resultados">Resultados</a><a href="#mariam">Sobre mí</a><a href="#preguntas">Preguntas</a></div>
+<a class="btn wa" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/></svg><span>Escríbeme</span></a>
 </div>
 </nav>
 
-<section class="hero" id="inicio">
+<section class="hero dk" id="inicio">
 <div class="w">
 <div>
-<h1>¿Tienes más de 40 y la comida se te ha ido de las manos?</h1>
-<p class="lead">Di adiós a los atracones en la premenopausia, sin dietas estrictas y desde casa.</p>
+<h1>Atracones en pre&shy;menopausia</h1>
+<p class="tag">ENTRENADORA ONLINE</p>
+<p class="lead">Di adiós a los atracones, sin dietas estrictas y desde casa.</p>
 <a class="btn wa" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/></svg>Quiero más información</a>
 <ul><li>100 % online</li><li>Con psicóloga en el equipo</li><li>Sin pasar hambre</li></ul>
 </div>
-<figure><img src="img/800e736e93de29a2a878bd67e863f07c.jpg" alt="Mariam, entrenadora de Fitness With Golden, en el gimnasio"><figcaption>Mariam · Entrenadora online especializada en atracones</figcaption></figure>
+<figure><img class="foto" src="img/800e736e93de29a2a878bd67e863f07c.jpg" alt="Mariam, entrenadora de Fitness With Golden"><figcaption>Mariam · Entrenadora online</figcaption></figure>
+</div>
+</section>
+
+<section>
+<div class="w c">
+<h2>¿Te suena?</h2>
+<p class="sub">Puede que te veas en alguna de estas situaciones.</p>
+</div>
+<div class="w">
+<div class="grid3">
+<div class="card"><b>Aguantas todo el día</b><p>Y por la noche acabas en la cocina comiendo sin parar, aunque no tengas hambre.</p></div>
+<div class="card"><b>Tu cuerpo ya no es el de antes</b><p>Comes lo mismo de siempre, pero se te acumula en la tripa y los pantalones ya no te cierran.</p></div>
+<div class="card"><b>Duermes fatal</b><p>Y al día siguiente estás tan cansada y tan nerviosa que lo único que te calma es comer.</p></div>
+<div class="card"><b>Has probado mil dietas</b><p>Aguantas una semana, dos como mucho. Luego llega el atracón y otra vez a empezar de cero.</p></div>
+<div class="card"><b>«Mañana lo compenso»</b><p>Te lo dices después de cada atracón, y al día siguiente casi no comes o te machacas a cardio.</p></div>
+<div class="card"><b>Crees que ya es tarde</b><p>Que a tu edad es lo que hay y que tu cuerpo ya no va a cambiar.</p></div>
+</div>
 </div>
 </section>
 
 <section class="dk">
-<div class="w c">
-<h2>¿Te suena?</h2>
-<p class="sub">Quizá te reconozcas en alguna de estas situaciones.</p>
-</div>
 <div class="w">
-<div class="grid3" style="text-align:left">
-<div class="card" style="border-color:var(--p)"><b>Comes «bien» todo el día</b><p>y por la noche acabas en la despensa, comiendo sin control hasta que te duele el estómago.</p></div>
-<div class="card" style="border-color:var(--p)"><b>Tu cuerpo ha cambiado</b><p>y no entiendes por qué: comes como siempre, pero ganas grasa en la tripa y la ropa ya no te queda igual.</p></div>
-<div class="card" style="border-color:var(--p)"><b>Duermes peor y tienes más ansiedad</b><p>y los días que estás cansada o con los nervios a flor de piel, la comida es lo único que te calma.</p></div>
-<div class="card" style="border-color:var(--p)"><b>Has probado mil dietas</b><p>y todas acaban igual: aguantas unos días a base de fuerza de voluntad y luego llega el atracón.</p></div>
-<div class="card" style="border-color:var(--p)"><b>Te prometes que mañana lo compensas</b><p>con un ayuno, más cardio o un día «a dieta», y esa restricción te lleva directa al siguiente atracón.</p></div>
-<div class="card" style="border-color:var(--p)"><b>Te miras al espejo y no te reconoces</b><p>y sientes que ya es tarde para cambiar, que a tu edad «es lo que hay».</p></div>
+<div class="c">
+<h2>Te has metido en un bucle</h2>
+<p class="intro">Y no tiene nada que ver con la fuerza de voluntad. Con los cambios hormonales de esta etapa es habitual dormir peor, estar más nerviosa y que te cueste más controlar el hambre. Si encima intentas arreglarlo comiendo menos, el cuerpo te pide todavía más comida.</p>
+</div>
+<div class="bucle">
+<div class="izq">
+<div class="anillo" role="img" aria-label="El bucle de los atracones: restricción, atracón, culpa y compensación, y vuelta a empezar">
+<div class="aro"></div>
+<svg class="flechas" viewBox="0 0 100 100" fill="none" stroke="#FFD4EE" stroke-opacity=".75" stroke-width=".6" stroke-linecap="round" stroke-linejoin="round"><path d="M72.20 25.68L72.84 29.00L69.52 28.36M74.32 72.20L71.00 72.84L71.64 69.52M27.80 74.32L27.16 71.00L30.48 71.64M25.68 27.80L29.00 27.16L28.36 30.48"/></svg>
+<div class="giro"><div class="estela"></div><span class="cabeza"></span></div>
+<p class="centro serif">y vuelta<br>a empezar</p>
+<span class="nodo" style="left:50%;top:19%;animation-delay:0s">Restricción</span>
+<span class="nodo" style="left:81%;top:50%;animation-delay:-6.75s">Atracón</span>
+<span class="nodo" style="left:50%;top:81%;animation-delay:-4.5s">Culpa</span>
+<span class="nodo" style="left:19%;top:50%;animation-delay:-2.25s">Compensación</span>
 </div>
 </div>
-</section>
-
-<section class="dk prob" style="padding-top:0">
-<div class="w c">
-<h2>No es falta de fuerza de voluntad.</h2>
-<p class="big">En la premenopausia tus hormonas fluctúan: duermes peor, el estrés pesa más y cambia cómo gestionas el hambre. Si encima <strong>te pones a dieta para compensar</strong>, el cuerpo responde con más ansiedad por comer. <strong>No necesitas comer menos. Necesitas un plan pensado para esta etapa</strong>, y a alguien que te acompañe mientras rompes el bucle.</p>
-<div class="loop" aria-label="El bucle de los atracones: restricción, atracón, culpa y compensación"><span>Restricción</span><i>→</i><span>Atracón</span><i>→</i><span>Culpa</span><i>→</i><span>Compensación</span><i>↺</i></div>
+<div class="fases">
+<div class="fase"><span class="m" aria-hidden="true" style="animation-delay:0s"></span><div><h3>Restricción</h3><p>Comes poco, te saltas comidas o te prohíbes lo que te gusta. Tu cuerpo lo nota y te pide comida.</p></div></div>
+<div class="fase"><span class="m" aria-hidden="true" style="animation-delay:-6.75s"></span><div><h3>Atracón</h3><p>Llega un momento en el que no puedes más y comes mucho, muy rápido y sin control. Muchas veces ni siquiera es hambre, sino cansancio o nervios.</p></div></div>
+<div class="fase"><span class="m" aria-hidden="true" style="animation-delay:-4.5s"></span><div><h3>Culpa</h3><p>Después te sientes fatal, con la sensación de haberlo vuelto a estropear todo.</p></div></div>
+<div class="fase"><span class="m" aria-hidden="true" style="animation-delay:-2.25s"></span><div><h3>Compensación</h3><p>Al día siguiente comes todavía menos o te machacas a cardio para arreglarlo. Y eso te lleva directa al siguiente atracón.</p></div></div>
+</div>
+</div>
+<p class="remate c">Por eso las dietas no te funcionan. Para salir de aquí hay que cortar el bucle, y en eso te ayudo yo.</p>
 </div>
 </section>
 
 <section id="metodo">
 <div class="w">
 <div class="c">
-<h2>Adiós Atracones: el método</h2>
-<p class="sub">Cuatro pilares para que dejes de pelearte con la comida y te sientas fuerte en esta etapa.</p>
+<h2>Así te ayudo a salir del bucle</h2>
+<p class="sub">En Adiós Atracones trabajamos cuatro cosas a la vez.</p>
 </div>
 <div class="pil">
-<article><div class="L">N</div><h3>Nutrición flexible</h3><p class="k">Para qué te sirve</p><p>Comer suficiente y sin alimentos prohibidos, con un plan adaptado a ti y a tus cambios hormonales, para que el hambre deje de dispararse por la noche.</p></article>
-<article><div class="L">F</div><h3>Fuerza</h3><p class="k">Para qué te sirve</p><p>Mantener tu masa muscular y tus huesos, que a partir de los 40 se pierden más rápido, y reducir la ansiedad. Entrenamos para estar fuertes, nunca para «quemar» lo que comes.</p></article>
-<article><div class="L">M</div><h3>Mente</h3><p class="k">Para qué te sirve</p><p>Trabajar con la psicóloga del equipo la culpa, el hambre emocional y la relación con tu cuerpo, junto a otras mujeres que viven lo mismo que tú.</p></article>
-<article><div class="L">S</div><h3>Seguimiento</h3><p class="k">Para qué te sirve</p><p>No estar sola: revisiones cada semana, WhatsApp para tus dudas y corrección de técnica por vídeo para que avances sin parones.</p></article>
+<article><div class="L">N</div><h3>Nutrición</h3><p>Te preparo un plan de alimentación flexible, sin alimentos prohibidos y con comida suficiente. Cuando comes bien durante el día, llegas a la noche con mucha menos ansiedad.</p></article>
+<article><div class="L">F</div><h3>Fuerza</h3><p>A partir de los 40 se pierde músculo más rápido. Entrenando fuerza lo mantienes y te sientes con más energía. Aquí no se entrena para quemar lo que has comido.</p></article>
+<article><div class="L">M</div><h3>Mente</h3><p>Una vez al mes nos conectamos en grupo con la psicóloga del equipo para hablar de la culpa, del hambre emocional o de cómo te ves, con otras mujeres que están pasando por lo mismo.</p></article>
+<article><div class="L">S</div><h3>Seguimiento</h3><p>Cada semana revisamos cómo vas. Me escribes por WhatsApp cuando lo necesites y me mandas vídeos entrenando para que te corrija la técnica.</p></article>
 </div>
 <div class="incl" aria-label="Qué incluye">
-<span>Plan de entrenamiento personalizado</span><span>Plan nutricional flexible</span><span>Sesión mensual con la psicóloga</span><span>Revisiones semanales</span><span>Contacto por WhatsApp</span><span>Corrección de ejercicios por vídeo</span>
+<span>Plan de entrenamiento a tu medida</span><span>Plan de alimentación flexible</span><span>Sesión mensual con la psicóloga</span><span>Revisión semanal</span><span>WhatsApp conmigo</span><span>Corrección de técnica por vídeo</span>
 </div>
-<p class="c" style="margin:28px auto 0;max-width:640px;font-size:15px">Entrena en casa o en el gimnasio, a tu horario y estés donde estés.</p>
+<p class="c" style="margin:28px auto 0;max-width:640px;font-size:15px">Puedes entrenar en casa o en el gimnasio, cuando mejor te vaya.</p>
 </div>
 </section>
 
 <section class="dk" id="resultados">
-<div class="w c">
+<div class="w">
+<div class="c">
 <h2>Ellas ya lo han conseguido</h2>
 <p class="sub">Antes y después de alumnas mías.</p>
 </div>
-<div class="carril"><div class="pista" id="pista"></div></div>
+<div class="antes">
+<img src="img/c921f398cd84ada030e83d8296f46c20.jpg" alt="Antes y después de una alumna, de perfil" loading="lazy">
+<img src="img/99bcce0231f871a541d702537da931ce.jpg" alt="Antes y después de una alumna, de frente" loading="lazy">
+<img src="img/c7f1cd9427c716a119b9ef89fb8bc577.jpg" alt="Antes y después de una alumna, de perfil" loading="lazy">
+<img src="img/7ae05fca9550bac395b5b8e3e2075d21.jpg" alt="Antes y después de una alumna, de perfil" loading="lazy">
+</div>
+</div>
 </section>
 
 <section class="dk yo" id="mariam" style="padding-top:0">
 <div class="w">
-<img src="img/800e736e93de29a2a878bd67e863f07c.jpg" alt="Mariam en el gimnasio" loading="lazy">
+<img class="foto" src="img/800e736e93de29a2a878bd67e863f07c.jpg" alt="Mariam en el gimnasio" loading="lazy">
 <div>
-<h2>Soy Mariam, y yo también estuve ahí</h2>
-<p>Con 16 años empecé a comer muy poco para adelgazar, como veía en Instagram. Al principio funcionó, pero enseguida llegaron los atracones: una necesidad inmensa de comer que no podía parar hasta que me dolía el estómago.</p>
-<p>Después venían la culpa y el «mañana lo compenso». Así estuve varios años, sin entender por qué no conseguía salir.</p>
-<p>Con mucho esfuerzo, formación, autoconocimiento y terapia, mejoré mi relación con la comida y con mi cuerpo. Hoy soy entrenadora online y ayudo cada día a mujeres a conseguir el cambio físico que buscan mientras hacen las paces con la comida.</p>
-<p>Sé que en la premenopausia todo esto se complica, y por eso he creado una versión de Adiós Atracones pensada para esta etapa.</p>
-<p class="q">Mi misión: que ninguna mujer tenga que vivir lo que viví yo, tenga la edad que tenga.</p>
-<p class="sig">Mariam</p>
+<h2>Yo también he estado ahí</h2>
+<p>Quería adelgazar e hice lo que veía en Instagram: comer muy poco. Al principio funcionó, y por primera vez me gustaba lo que veía en el espejo.</p>
+<p>Pero al poco tiempo empezaron los atracones. Me entraban unas ganas de comer enormes y no paraba hasta que me dolía el estómago. Luego venían la culpa y el «mañana lo compenso». Así estuve varios años, sin entender por qué no conseguía salir.</p>
+<p>Me costó mucho, pero con terapia, formándome y aprendiendo a escucharme, cambié mi relación con la comida y con mi cuerpo.</p>
+<p>Hoy soy entrenadora online y ayudo a mujeres a cambiar su físico sin pelearse con la comida. Y como sé que en la premenopausia todo se complica un poco más, he adaptado Adiós Atracones a esta etapa.</p>
+<p class="q serif">No quiero que ninguna mujer pase por lo que pasé yo.</p>
+<p class="sig serif">Mariam</p>
 </div>
 </div>
 </section>
 
 <section id="empezar">
 <div class="w c">
-<h2>Empezar es muy sencillo</h2>
-<p class="sub">Sin compromiso: primero hablamos y luego decides con calma.</p>
-<ol class="steps" style="text-align:left">
-<li><b>Me escribes por WhatsApp</b><p>Me cuentas brevemente cómo estás y qué te gustaría cambiar.</p></li>
-<li><b>Analizo tu caso</b><p>Te hago unas preguntas sobre tus hábitos, tus atracones y tu momento hormonal.</p></li>
-<li><b>Te explico el programa</b><p>Te cuento cómo trabajaríamos juntas y cómo lo adaptamos a tu vida.</p></li>
-<li><b>Decides con calma</b><p>Si te encaja, empezamos. Si no, no pasa nada.</p></li>
+<h2>¿Cómo empezamos?</h2>
+<p class="sub">Sin compromiso. Primero hablamos y luego decides.</p>
+<ol class="steps">
+<li><b>Me escribes por WhatsApp</b><p>Cuéntame un poco cómo estás y qué te gustaría cambiar.</p></li>
+<li><b>Hablamos de tu caso</b><p>Te haré algunas preguntas sobre tu día a día, tus atracones y cómo te sientes.</p></li>
+<li><b>Te explico el programa</b><p>Te cuento cómo trabajaríamos y cómo lo adaptamos a tu vida.</p></li>
+<li><b>Tú decides</b><p>Si te encaja, empezamos. Si no, no pasa nada.</p></li>
 </ol>
-<p class="info">Al pulsar el botón se abre WhatsApp con un mensaje ya escrito para que solo tengas que enviarlo.</p>
+<p class="info">Al darle al botón se abre WhatsApp con un mensaje ya escrito. Solo tienes que enviarlo.</p>
 <a class="btn wa" href="#" style="margin-top:26px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/></svg>Quiero más información</a>
 <p class="note">Sin compromiso · 100 % online · Con psicóloga en el equipo</p>
 </div>
@@ -239,7 +283,7 @@ footer p{margin:0;opacity:.85;max-width:520px}
 
 <section class="dk faq" id="preguntas">
 <div class="w">
-<div><h2>Preguntas frecuentes</h2><p class="hint">¿Te queda alguna duda? <a class="wa" href="#">Escríbeme por WhatsApp</a>.</p></div>
+<div><h2>Preguntas frecuentes</h2><p class="hint">¿Tienes otra duda? <a class="wa" href="#">Escríbeme por WhatsApp</a>.</p></div>
 <div id="faq"></div>
 </div>
 </section>
@@ -247,7 +291,7 @@ footer p{margin:0;opacity:.85;max-width:520px}
 <section class="fin">
 <div class="w c">
 <h2>Tu cambio empieza con un mensaje</h2>
-<p class="sub">Me gustaría conocerte, analizar tu caso y trazar juntas un plan para que digas adiós a los atracones en esta etapa de tu vida.</p>
+<p class="sub">Escríbeme, cuéntame cómo estás y vemos juntas cómo dejar atrás los atracones.</p>
 <a class="btn wa" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/></svg>Quiero más información</a>
 <p class="note">Sin compromiso · 100 % online</p>
 </div>
@@ -255,32 +299,31 @@ footer p{margin:0;opacity:.85;max-width:520px}
 
 <footer>
 <div class="w">
-<div style="letter-spacing:.24em;font-weight:500">FITNESS WITH <b>GOLDEN</b></div>
-<p>Adiós Atracones · Programa online para mujeres en la premenopausia. El programa no sustituye el seguimiento de tu médico.</p>
+<div style="font-family:Jost,sans-serif;letter-spacing:.24em;font-weight:500">FITNESS WITH <b>GOLDEN</b></div>
+<p>Adiós Atracones · Programa online para mujeres en la premenopausia. No sustituye el seguimiento de tu médico.</p>
 <a class="wa" href="#" style="font-weight:500">WhatsApp: +34 691 030 827</a>
 </div>
 </footer>
 
-<div class="fix"><a class="btn wa" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/></svg>Quiero más información</a></div>
+<div class="fix off"><a class="btn wa" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/></svg>Quiero más información</a></div>
 
 <script>
 {
-const WA='https://wa.me/34691030827?text='+encodeURIComponent('¡Hola Mariam! Estoy en la premenopausia y me gustaría recibir más información sobre tu programa Adiós Atracones.');
+const WA='https://wa.me/34691030827?text='+encodeURIComponent('¡Hola Mariam! Me gustaría tener más información sobre Adiós Atracones para la premenopausia.');
 document.querySelectorAll('a.wa').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener'});
-
-const fotos=['c921f398cd84ada030e83d8296f46c20','99bcce0231f871a541d702537da931ce','c7f1cd9427c716a119b9ef89fb8bc577','7ae05fca9550bac395b5b8e3e2075d21','b584f025e381e52471bd0b4d239b60b0','3583d64463b59d8ed36721e0e00122d0','7ff0045b49fde6f9bf7cb861f753459e','b883caeb592c7628594ea71d11fc75c1','9f35483ece8f4397fb2a48a811a7c022','b4221ad35ecbc61798b670da4fe6eac4','68a34a39dad91ce2b059817f2ee3ad83','8dc59e086ef0fdf1284f7414c5786d54','a3987c16e473b9904eb6411a513369da','83b3d1898e81e92d7e1acec84c305888','1261e28870a568023ee012f28121695f','4a9cb98d4b2f9ff40bd7438cd47701a4','93904a81d54de6ee18dca3854845dc1b','5ea23bf6f39a7fbb2515796a36988c38','60480270dd0fd688bebebeab06674549','69d4176ff121d8cfb7c7775776bcf15b','a050a19bc28f59c7f3b8fd9b5c633e8c','01ff07b549a595e2bf790105d798f707','66a1769b3078a8e0eb01b3ad8425a4ff','c2d769b9beeda9393aa549422edd1ea4'];
-document.getElementById('pista').innerHTML=[0,1].map(k=>fotos.map(f=>`<img class="caso" loading="lazy" src="img/${f}.jpg" ${k?'alt="" aria-hidden="true"':'alt="Antes y después de una alumna"'}>`).join('')).join('');
+const fix=document.querySelector('.fix'),heroBtn=document.querySelector('.hero .btn');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(([e])=>fix.classList.toggle('off',e.isIntersecting||e.boundingClientRect.top>0));io.observe(heroBtn)}else fix.classList.remove('off');
 
 const faq=[
-['¿Es para mí si estoy en la premenopausia?','Sí. El programa está pensado para mujeres a partir de los 40 que notan cambios en su cuerpo, su sueño o su ansiedad por comer. Adaptamos el entrenamiento y la alimentación a tu momento.'],
-['¿Cómo sé si estoy en la premenopausia?','Suele empezar a partir de los 40 con cambios en el ciclo, peor descanso, más irritabilidad o cambios en la grasa corporal. Quien lo confirma es tu médico o ginecóloga; nosotras adaptamos el plan a lo que te pasa.'],
-['¿Todo es online?','Sí. Entrenas en casa o en tu gimnasio con tu plan en el móvil, hacemos las revisiones a distancia, las sesiones con la psicóloga son por videollamada y estamos en contacto por WhatsApp.'],
-['¿Voy a tener que hacer dieta?','No. Trabajamos con un sistema de alimentación flexible, sin alimentos prohibidos y comiendo suficiente. Las dietas estrictas son justo lo que alimenta el bucle de los atracones.'],
-['Nunca he entrenado, ¿puedo empezar?','Claro. Empezamos desde tu nivel y me envías vídeos para que te corrija la técnica, así avanzas con seguridad y sin lesiones.'],
-['¿Necesito ir a un gimnasio?','No. Podemos plantear el plan en casa con poco material o en el gimnasio, según lo que prefieras.'],
-['¿Qué papel tiene la psicóloga?','Cada mes hay una sesión grupal con la psicóloga del equipo para trabajar temas como la culpa, el hambre emocional o la imagen corporal, junto a otras mujeres en tu misma situación.'],
-['¿Sustituye a mi médico?','No. El programa no es un tratamiento médico ni para los síntomas de la menopausia. Si tienes alguna patología o tomas medicación, lo tendremos en cuenta y seguiremos las indicaciones de tu médico.'],
-['¿Escribirte tiene compromiso?','Ninguno. Me escribes, hablamos de tu caso y decides con calma si quieres empezar.']
+['¿Esto es para mí?','Si tienes más de 40, notas que tu cuerpo está cambiando y la comida se te ha ido de las manos, sí. Adapto el entrenamiento y la alimentación a lo que te está pasando ahora.'],
+['¿Cómo sé si estoy en la premenopausia?','Suele empezar a partir de los 40: la regla cambia, duermes peor, estás más irritable o notas que se te acumula más grasa en la tripa. Quien te lo puede confirmar es tu médico o tu ginecóloga.'],
+['¿Es todo online?','Sí. Entrenas en casa o en tu gimnasio con el plan en el móvil, las revisiones las hacemos a distancia, la sesión con la psicóloga es por videollamada y hablamos por WhatsApp.'],
+['¿Voy a tener que hacer dieta?','No. Vas a comer suficiente y sin alimentos prohibidos. Las dietas estrictas son justo lo que te mete en el bucle.'],
+['Nunca he entrenado, ¿puedo apuntarme?','Claro. Empezamos desde tu nivel y me mandas vídeos para que te corrija la técnica.'],
+['¿Necesito ir al gimnasio?','No hace falta. Te puedo preparar el plan para casa, con poco material, o para el gimnasio. Como prefieras.'],
+['¿Qué hace la psicóloga?','Una vez al mes hacemos una sesión en grupo con ella. Se trabajan cosas como la culpa, el hambre emocional o la relación con tu cuerpo.'],
+['¿Esto sustituye a mi médico?','No. No es un tratamiento médico ni para los síntomas de la menopausia. Si tienes alguna patología o tomas medicación, lo tenemos en cuenta y seguimos lo que te diga tu médico.'],
+['¿Escribirte me compromete a algo?','A nada. Hablamos, te explico el programa y decides con calma.']
 ];
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
