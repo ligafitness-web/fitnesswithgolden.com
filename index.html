@@ -160,6 +160,13 @@ footer p{margin:0;opacity:.85;max-width:520px}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.giro{display:none}.nodo,.fase .m{animation:none}.btn,.card,.incluye article,.wa-flot{transition:none}.pista{animation:none}.carril{overflow-x:auto}}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1104952534005416');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1104952534005416&ev=PageView&noscript=1" alt=""></noscript>
 </head>
 <body>
 
@@ -364,7 +371,7 @@ footer p{margin:0;opacity:.85;max-width:520px}
 <script>
 {
 const WA='https://wa.me/34691030827?text='+encodeURIComponent('¡Hola Mariam! Me gustaría tener más información sobre Adiós Atracones para la premenopausia.');
-document.querySelectorAll('a.wa').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener'});
+document.querySelectorAll('a.wa').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener';a.addEventListener('click',()=>{if(window.fbq)fbq('track','Contact')})});
 
 const faq=[
 ['¿Esto es para mí?','Si tienes más de 40, notas que tu cuerpo está cambiando y la comida se te ha ido de las manos, sí. Adapto el entrenamiento y la alimentación a lo que te está pasando ahora.'],
