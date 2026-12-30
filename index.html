@@ -152,6 +152,7 @@ footer{background:var(--p);color:var(--r);font-size:14px;padding:34px 0 104px}
 @media(min-width:1240px){footer{padding-bottom:40px}}
 footer .w{display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between;align-items:center}
 footer p{margin:0;opacity:.85;max-width:520px}
+footer .legal{display:flex;gap:18px;flex-wrap:wrap;width:100%}footer .legal a{color:var(--r);opacity:.8;text-decoration:none}footer .legal a:hover{opacity:1;text-decoration:underline}
 
 /* WhatsApp flotante */
 .wa-flot{position:fixed;right:clamp(14px,2vw,24px);bottom:clamp(14px,2vw,24px);z-index:30;width:64px;height:64px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -6px rgba(0,0,0,.45);transition:transform .15s}
@@ -160,13 +161,7 @@ footer p{margin:0;opacity:.85;max-width:520px}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.giro{display:none}.nodo,.fase .m{animation:none}.btn,.card,.incluye article,.wa-flot{transition:none}.pista{animation:none}.carril{overflow-x:auto}}
 </style>
-<!-- Meta Pixel -->
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','1104952534005416');
-fbq('track','PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1104952534005416&ev=PageView&noscript=1" alt=""></noscript>
+<script src="consent.js" defer></script>
 </head>
 <body>
 
@@ -363,6 +358,7 @@ fbq('track','PageView');
 <div style="font-family:Jost,sans-serif;letter-spacing:.24em;font-weight:500">FITNESS WITH <b>GOLDEN</b></div>
 <p>Adiós Atracones · Programa online para mujeres en la premenopausia. No sustituye el seguimiento de tu médico.</p>
 <a class="wa" href="#" style="font-weight:500">WhatsApp: +34 691 030 827</a>
+<nav class="legal"><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="#" data-cookies>Configurar cookies</a></nav>
 </div>
 </footer>
 
