@@ -115,8 +115,6 @@ nav .btn{padding:10px 18px;font-size:14px}
 .resenas-t{margin-top:clamp(64px,7vw,96px);font-size:clamp(30px,3.6vw,44px);line-height:1.1}
 .resenas{margin-top:clamp(28px,3vw,40px);columns:3 280px;column-gap:16px}
 .resenas img{display:block;width:100%;height:auto;margin:0 0 16px;break-inside:avoid;border-radius:12px;background:#fff}
-.resenas:not(.todas) img:nth-child(n+10){display:none}
-@media(max-width:620px){.resenas:not(.todas) img:nth-child(n+5){display:none}}
 .dk .btn.mas{margin-top:12px;background:transparent;color:var(--p);border:1.5px solid var(--p);font:inherit;font-weight:600;font-size:16px;cursor:pointer}
 
 /* sobre mí */
@@ -303,7 +301,6 @@ footer p{margin:0;opacity:.85;max-width:520px}
 <img src="img/resenas/19.webp" width="946" height="357" alt="Reseña de 5 estrellas de Laura Reverté: «El plan de alimentacion es perfecto ademas no passa hambre. El entereno tambien ademas que te resuelven las dudas que tengas.»" loading="lazy">
 <img src="img/resenas/20.webp" width="946" height="234" alt="Reseña de 5 estrellas de aalbaa 26: «Muy atentas y profesionales»" loading="lazy">
 </div>
-<div class="c"><button class="btn mas" type="button">Ver todas las reseñas</button></div>
 </div>
 </section>
 
@@ -368,8 +365,6 @@ footer p{margin:0;opacity:.85;max-width:520px}
 {
 const WA='https://wa.me/34691030827?text='+encodeURIComponent('¡Hola Mariam! Me gustaría tener más información sobre Adiós Atracones para la premenopausia.');
 document.querySelectorAll('a.wa').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener'});
-const mas=document.querySelector('.mas'),resenas=document.querySelector('.resenas');
-if(mas&&resenas)mas.addEventListener('click',()=>{resenas.classList.add('todas');mas.parentNode.remove()});
 
 const faq=[
 ['¿Esto es para mí?','Si tienes más de 40, notas que tu cuerpo está cambiando y la comida se te ha ido de las manos, sí. Adapto el entrenamiento y la alimentación a lo que te está pasando ahora.'],
