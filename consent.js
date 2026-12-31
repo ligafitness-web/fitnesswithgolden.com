@@ -25,7 +25,7 @@ function banner(){
    +'#cookies button:focus-visible{outline:3px solid #FFD4EE;outline-offset:2px}';
   document.head.appendChild(st);
   var d=document.createElement('div');d.id='cookies';d.setAttribute('role','dialog');d.setAttribute('aria-label','Aviso de cookies');
-  d.innerHTML='<p>Uso cookies propias para que la web funcione y, solo si me das permiso, cookies de Google Analytics y de Meta para medir las visitas y mis anuncios. <a href="cookies.html">Más información</a></p><div class="bt"><button type="button" class="no">Rechazar</button><button type="button" class="si">Aceptar</button></div>';
+  d.innerHTML='<p>Uso cookies propias para que la web funcione y, solo si me das permiso, cookies de Google Analytics y de Meta para medir las visitas y mis anuncios. <a href="/cookies.html">Más información</a></p><div class="bt"><button type="button" class="no">Rechazar</button><button type="button" class="si">Aceptar</button></div>';
   document.body.appendChild(d);
   d.querySelector('.si').onclick=function(){set('si');d.remove();activar()};
   d.querySelector('.no').onclick=function(){var tenia=!!(window.fbq||window.gtag);set('no');d.remove();if(tenia)location.reload()};
