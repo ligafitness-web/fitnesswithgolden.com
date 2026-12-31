@@ -1,6 +1,20 @@
 {
   "redirects": [
-    { "source": "/premenopausia", "destination": "/", "permanent": false },
-    { "source": "/premenopausia/", "destination": "/", "permanent": false }
+    {
+      "source": "/premenopausia",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/premenopausia/",
+      "destination": "/",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/wa",
+      "destination": "/wa/index.html"
+    }
   ]
 }
