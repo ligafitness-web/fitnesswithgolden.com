@@ -370,7 +370,7 @@ footer .legal{display:flex;gap:18px;flex-wrap:wrap;width:100%}footer .legal a{co
 <script>
 {
 const WA='https://wa.me/34691030827?text='+encodeURIComponent('¡Hola Mariam! Me gustaría tener más información sobre Adiós Atracones para la premenopausia.');
-document.querySelectorAll('a.wa').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener';a.addEventListener('click',()=>{if(window.fbq)fbq('track','Contact')})});
+document.querySelectorAll('a.wa').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener';a.addEventListener('click',()=>{if(window.fbq)fbq('track','Contact');if(window.gtag)gtag('event','contacto_whatsapp')})});
 
 const faq=[
 ['¿Esto es para mí?','Si tienes más de 40, notas que tu cuerpo está cambiando y la comida se te ha ido de las manos, sí. Adapto el entrenamiento y la alimentación a lo que te está pasando ahora.'],

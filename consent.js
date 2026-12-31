@@ -1,6 +1,6 @@
 /* Aviso de cookies y píxel de Meta: el píxel solo se carga si la persona acepta. */
 (function(){
-var K='fwg-cookies',ID='1104952534005416';
+var K='fwg-cookies',ID='1104952534005416',GA='G-YX0H8ZHHR7';
 function get(){try{return localStorage.getItem(K)}catch(e){return null}}
 function set(v){try{localStorage.setItem(K,v)}catch(e){}}
 function pixel(){
@@ -8,6 +8,13 @@ function pixel(){
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init',ID);fbq('track','PageView');
 }
+function analytics(){
+  if(window.gtag)return;
+  var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id='+GA;document.head.appendChild(t);
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+  gtag('js',new Date());gtag('config',GA);
+}
+function activar(){pixel();analytics()}
 function banner(){
   if(document.getElementById('cookies'))return;
   var st=document.createElement('style');
@@ -18,14 +25,14 @@ function banner(){
    +'#cookies button:focus-visible{outline:3px solid #FFD4EE;outline-offset:2px}';
   document.head.appendChild(st);
   var d=document.createElement('div');d.id='cookies';d.setAttribute('role','dialog');d.setAttribute('aria-label','Aviso de cookies');
-  d.innerHTML='<p>Uso cookies propias para que la web funcione y, solo si me das permiso, cookies de Meta para medir mis anuncios. <a href="cookies.html">Más información</a></p><div class="bt"><button type="button" class="no">Rechazar</button><button type="button" class="si">Aceptar</button></div>';
+  d.innerHTML='<p>Uso cookies propias para que la web funcione y, solo si me das permiso, cookies de Google Analytics y de Meta para medir las visitas y mis anuncios. <a href="cookies.html">Más información</a></p><div class="bt"><button type="button" class="no">Rechazar</button><button type="button" class="si">Aceptar</button></div>';
   document.body.appendChild(d);
-  d.querySelector('.si').onclick=function(){set('si');d.remove();pixel()};
-  d.querySelector('.no').onclick=function(){var tenia=!!window.fbq;set('no');d.remove();if(tenia)location.reload()};
+  d.querySelector('.si').onclick=function(){set('si');d.remove();activar()};
+  d.querySelector('.no').onclick=function(){var tenia=!!(window.fbq||window.gtag);set('no');d.remove();if(tenia)location.reload()};
 }
 window.fwgCookies=banner;
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cookies]');if(a){e.preventDefault();banner()}});
 var v=get();
-if(v==='si')pixel();
+if(v==='si')activar();
 else if(v!=='no'){if(document.body)banner();else document.addEventListener('DOMContentLoaded',banner)}
 })();
