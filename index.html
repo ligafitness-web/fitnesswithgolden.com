@@ -80,11 +80,23 @@ nav .btn{padding:11px 20px;font-size:14.5px;box-shadow:none;background:var(--p);
 .hero .btn{margin-top:30px}
 .vsl{position:relative;max-width:min(880px,max(560px,calc((100vh - 390px) * 16 / 9)));margin:24px auto 0;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,212,238,.35),0 30px 60px -26px rgba(0,0,0,.75)}
 .vsl video{display:block;width:100%;height:100%}
-.vsl button{position:absolute;inset:0;width:100%;border:0;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:14px;padding:0 0 clamp(10px,2vw,22px);background:linear-gradient(transparent 55%,rgba(70,0,19,.78));color:var(--p);font:600 clamp(14px,1.8vw,18px)/1.2 Inter,system-ui,sans-serif}
-.vsl button[hidden]{display:none}
-.vsl button span{display:flex;align-items:center;justify-content:center;width:clamp(48px,6vw,72px);aspect-ratio:1;border-radius:50%;background:var(--p);color:var(--r);box-shadow:0 0 0 8px rgba(255,212,238,.28);transition:transform .15s}
-.vsl button:hover span{transform:scale(1.07)}
-.vsl button svg{width:46%;height:46%;margin-left:5%}
+.vsl button{border:0;cursor:pointer;padding:0;color:#fff}
+.vsl .toca{position:absolute;inset:0;width:100%;height:100%;background:transparent;z-index:2}
+.vsl button:focus-visible{outline:3px solid var(--p);outline-offset:-3px}
+.vsl .capa{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2vw,16px);padding:0 20px;text-align:center;pointer-events:none;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.22),rgba(0,0,0,.6));font:600 clamp(15px,2vw,19px)/1.25 Inter,system-ui,sans-serif;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.vsl .capa.pausa{background:rgba(0,0,0,.18)}
+.vsl .capa .ic{display:flex;align-items:center;justify-content:center;width:clamp(56px,8vw,80px);aspect-ratio:1;border-radius:50%;background:var(--p);color:var(--r);box-shadow:0 0 0 6px rgba(255,212,238,.3)}
+.vsl .capa .ic svg{width:46%;height:46%}
+.vsl .capa.sonido .ic{animation:latido 1.8s ease-in-out infinite}
+@keyframes latido{50%{transform:scale(1.08);box-shadow:0 0 0 14px rgba(255,212,238,.1)}}
+.vsl .mini{position:absolute;right:12px;z-index:3;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center}
+.vsl .mini svg{width:18px;height:18px}
+.vsl .mudo{top:12px}
+.vsl .play{bottom:14px}
+.vsl .barra{position:absolute;left:0;right:0;bottom:0;height:6px;z-index:3;background:rgba(255,255,255,.18);pointer-events:none}
+.vsl .barra i{display:block;height:100%;background:var(--p);transform-origin:left;transform:scaleX(0);transition:transform .3s linear}
+.vsl [hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.vsl .capa.sonido .ic{animation:none}}
 .online{margin:22px 0 0;display:flex;justify-content:center;align-items:center;gap:9px;font-size:15px;font-weight:500}
 .online svg{width:22px;height:22px}
 @media(max-width:480px){.sintomas{letter-spacing:.1em;padding-left:calc(4px + .1em)}.sintomas li+li::before{margin:0 .7em 0 .6em}}
@@ -347,7 +359,12 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 <p class="lead">Di adiós a los atracones, sin dietas estrictas y desde casa.</p>
 <div class="vsl">
 <video src="/video/adios-atracones.mp4" poster="/video/adios-atracones.jpg" width="1280" height="720" controls playsinline preload="none" aria-label="Vídeo: Mariam explica los atracones en la premenopausia"></video>
-<button type="button" hidden><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>Ver el vídeo · 4 min</button>
+<div class="capa sonido" hidden><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></span><span>¡Es importante! Haz clic para activar el sonido</span></div>
+<div class="capa pausa" hidden><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8z" fill="currentColor"/></svg></span></div>
+<button type="button" class="toca" aria-label="Activar el sonido del vídeo" hidden></button>
+<button type="button" class="mini mudo" aria-label="Silenciar" hidden><span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></span><span class="off" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z" fill="currentColor"/><path d="m23 9-6 6M17 9l6 6"/></svg></span></button>
+<button type="button" class="mini play" aria-label="Pausar" hidden><span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="3"/></svg></span><span class="off" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8z" fill="currentColor"/></svg></span></button>
+<div class="barra" aria-hidden="true" hidden><i></i></div>
 </div>
 <a class="btn wa" href="/wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/></svg>Quiero más información</a>
 <p class="online"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>100 % online</p>
@@ -542,7 +559,21 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 
 <script>
 {
-{const v=document.querySelector('.vsl video'),b=document.querySelector('.vsl button');v.controls=false;b.hidden=false;b.addEventListener('click',()=>{b.hidden=true;v.controls=true;v.play();v.focus()});v.addEventListener('play',()=>{b.hidden=true;v.controls=true})}
+{const caja=document.querySelector('.vsl'),q=x=>caja.querySelector(x),v=q('video'),toca=q('.toca'),sonido=q('.capa.sonido'),pausa=q('.capa.pausa'),mudo=q('.mudo'),play=q('.play'),barra=q('.barra'),linea=q('.barra i');
+let conSonido=false,pausado=false,visible=false;
+const auto=!matchMedia('(prefers-reduced-motion: reduce)').matches&&!navigator.connection?.saveData;
+const icono=(b,off)=>{b.querySelector('.on').hidden=off;b.querySelector('.off').hidden=!off};
+const arrancar=()=>v.play().catch(()=>{});
+const pintar=()=>{sonido.hidden=conSonido;pausa.hidden=!conSonido||!v.paused;mudo.hidden=play.hidden=!conSonido;barra.hidden=!conSonido;icono(mudo,v.muted);icono(play,v.paused);mudo.setAttribute('aria-label',v.muted?'Activar sonido':'Silenciar');play.setAttribute('aria-label',v.paused?'Reproducir':'Pausar');toca.setAttribute('aria-label',!conSonido?'Activar el sonido del vídeo':v.paused?'Reproducir el vídeo':'Pausar el vídeo')};
+const alternar=()=>{pausado=!v.paused;pausado?v.pause():arrancar()};
+v.controls=false;v.muted=true;v.loop=true;toca.hidden=false;
+toca.addEventListener('click',()=>{if(conSonido)return alternar();conSonido=true;pausado=false;v.loop=false;v.muted=false;v.currentTime=0;arrancar();pintar()});
+play.addEventListener('click',alternar);
+mudo.addEventListener('click',()=>{v.muted=!v.muted;pintar()});
+v.addEventListener('play',pintar);v.addEventListener('pause',pintar);v.addEventListener('ended',()=>{pausado=true;pintar()});
+v.addEventListener('timeupdate',()=>{if(v.duration)linea.style.transform=`scaleX(${v.currentTime/v.duration})`});
+new IntersectionObserver(([e])=>{if(e.intersectionRatio>=.3){visible=true}else if(!e.isIntersecting){visible=false}else return;if(!visible)v.pause();else if(!pausado&&(conSonido||auto))arrancar()},{threshold:[0,.3]}).observe(caja);
+pintar()}
 document.querySelectorAll('a.wa').forEach(a=>{a.href='/wa';a.target='_blank';a.rel='noopener';a.addEventListener('click',()=>{if(window.fbq)fbq('track','Contact');if(window.gtag)gtag('event','contacto_whatsapp')})});
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
 document.documentElement.classList.add('anim');
