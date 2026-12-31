@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atracones en premenopausia · Adiós Atracones</title>
-<meta name="claude:search" content="Landing de una sola página para un programa online contra los atracones en la premenopausia. Granate y rosa con títulos en serif cursiva: portada tipográfica, franja de confianza, frases con las que identificarse, un ciclo animado del bucle de los atracones, tarjetas del programa con un móvil ilustrado de la app, carrusel de antes y después, reseñas de Google, historia de la entrenadora, pasos, preguntas frecuentes y botones de WhatsApp.">
+<meta name="claude:search" content="Landing de una sola página para un programa online contra los atracones en la premenopausia. Granate y rosa con títulos en serif cursiva: portada con órbitas animadas, cinta de ventajas en movimiento, frases con las que identificarse, un ciclo animado del bucle de los atracones, un esquema de cómo se corta cada fase, una comparativa con las dietas, tarjetas del programa con un móvil ilustrado de la app, un calendario animado de un mes en el programa, carrusel de antes y después, reseñas de Google en movimiento, historia de la entrenadora, pasos, preguntas frecuentes y botones de WhatsApp.">
 <meta name="description" content="Adiós Atracones: programa online para dejar los atracones en la premenopausia, sin dietas estrictas, con psicóloga en el equipo, plan de entrenamiento y nutrición a tu medida y revisiones cada semana.">
 <meta name="theme-color" content="#460013">
 <meta property="og:type" content="website">
@@ -55,13 +55,19 @@ nav .w{display:flex;align-items:center;gap:28px;height:68px}
 .logo b{font-weight:700}
 .links{display:flex;gap:26px;font-size:14.5px;font-weight:500}
 .links a{text-decoration:none;opacity:.8;transition:opacity .15s}.links a:hover{opacity:1}
-nav .btn{padding:11px 20px;font-size:14.5px;box-shadow:none}
+nav .btn{padding:11px 20px;font-size:14.5px;box-shadow:none;background:var(--p);color:var(--r)}
 @media(max-width:880px){.links{display:none}}
 @media(max-width:420px){nav .btn span{display:none}nav .btn{padding:11px}}
 
 /* portada */
 .hero{position:relative;overflow:hidden;text-align:center;padding:clamp(72px,10vw,132px) 0 clamp(84px,10vw,136px);background:radial-gradient(120% 80% at 50% 0%,#6e0d2b 0%,var(--r) 62%)}
-.aros{position:absolute;left:50%;top:50%;width:min(1180px,170vw);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}
+.orb{position:absolute;left:50%;top:50%;aspect-ratio:1;border-radius:50%;border:1px dashed rgba(255,212,238,.24);pointer-events:none;animation:orbita 70s linear infinite}
+.orb.o1{width:min(720px,112vw)}
+.orb.o2{width:min(980px,150vw);border-style:solid;border-color:rgba(255,212,238,.09);animation-duration:120s;animation-direction:reverse}
+.orb.o3{width:min(470px,80vw);border-color:rgba(255,212,238,.14);animation-duration:45s}
+.orb i{position:absolute;left:50%;top:0;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:var(--p);box-shadow:0 0 12px 3px rgba(255,212,238,.55)}
+.orb i+i{top:100%}
+@keyframes orbita{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
 .hero .w{position:relative;max-width:1060px}
 .hero .tag{margin:0 0 22px;font-family:Jost,sans-serif;font-size:14px;font-weight:500;letter-spacing:.26em;text-indent:.26em}
 .hero h1{font-size:clamp(min(46px,11.4vw),7.6vw,98px);line-height:1;color:var(--w);hyphens:manual}
@@ -73,15 +79,6 @@ nav .btn{padding:11px 20px;font-size:14.5px;box-shadow:none}
 .online{margin:22px 0 0;display:flex;justify-content:center;align-items:center;gap:9px;font-size:15px;font-weight:500}
 .online svg{width:22px;height:22px}
 @media(max-width:480px){.sintomas{letter-spacing:.1em;padding-left:calc(4px + .1em)}.sintomas li+li::before{margin:0 .7em 0 .6em}}
-
-/* franja de confianza */
-.franja{background:var(--w);border-bottom:1px solid rgba(70,0,19,.08)}
-.franja ul{list-style:none;margin:0 auto;padding:26px clamp(20px,4vw,48px);max-width:1180px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px}
-.franja li{display:flex;align-items:center;gap:13px;font-size:15px;font-weight:600;line-height:1.3}
-.franja .i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--p);display:flex;align-items:center;justify-content:center}
-.franja .i svg{width:22px;height:22px}
-@media(max-width:900px){.franja ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:400px){.franja li{font-size:14px;gap:10px}.franja .i{width:38px;height:38px}}
 
 /* te suena */
 .frases{margin-top:clamp(40px,5vw,60px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
@@ -117,8 +114,8 @@ nav .btn{padding:11px 20px;font-size:14.5px;box-shadow:none}
 
 /* programa */
 .incluye{margin-top:clamp(44px,5vw,64px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.incluye article{background:var(--w);border-radius:20px;padding:34px 30px 36px;box-shadow:var(--sh);transition:transform .25s,box-shadow .25s}
-.incluye article:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(70,0,19,.06),0 26px 44px -24px rgba(70,0,19,.55)}
+.incluye article{background:var(--w);border-radius:20px;padding:34px 30px 36px;box-shadow:var(--sh);transition:translate .25s,box-shadow .25s}
+.incluye article:hover{translate:0 -4px;box-shadow:0 1px 2px rgba(70,0,19,.06),0 26px 44px -24px rgba(70,0,19,.55)}
 .ico{display:flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:16px;background:var(--r);color:var(--p)}
 .ico svg{width:28px;height:28px}
 .incluye h3{font-size:clamp(24px,2.1vw,27px);line-height:1.18;margin:24px 0 12px}
@@ -220,12 +217,102 @@ footer .bajo{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 footer .legal{display:flex;flex-wrap:wrap;gap:20px}
 footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:underline}
 
+
+/* cinta en movimiento */
+.cinta{background:var(--p);color:var(--r);overflow:hidden;padding:20px 0;border-bottom:1px solid rgba(70,0,19,.1)}
+.cinta .tira{display:flex;width:max-content;animation:desliza 45s linear infinite}
+.cinta ul{list-style:none;margin:0;padding:0;display:flex;align-items:center}
+.cinta li{display:flex;align-items:center;white-space:nowrap;font:italic 400 clamp(20px,2.2vw,27px)/1.2 'Noto Serif Display',Georgia,serif;font-synthesis:none}
+.cinta li::after{content:"";flex:none;width:8px;height:8px;margin:0 30px;background:var(--r);transform:rotate(45deg)}
+
+/* aparición al hacer scroll */
+.anim .rv{opacity:0;transform:translateY(26px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.anim .rv.in{opacity:1;transform:none}
+
+/* cada fase tiene salida */
+.salida{margin:clamp(44px,5vw,64px) auto 0;max-width:1000px;display:flex;flex-direction:column;gap:16px}
+.fila{display:grid;grid-template-columns:minmax(0,210px) minmax(0,130px) minmax(0,1fr);align-items:center}
+.fase-p{justify-self:end;padding:11px 20px;border:2px solid var(--r);border-radius:999px;background:var(--w);font:600 16px/1.2 Jost,sans-serif;white-space:nowrap;text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:rgba(70,0,19,.45)}
+.flecha{position:relative;height:2px;margin:0 16px 0 14px;background:repeating-linear-gradient(90deg,var(--r) 0 8px,transparent 8px 14px);background-size:28px 2px;animation:flujo .9s linear infinite}
+.flecha::after{content:"";position:absolute;right:0;top:50%;width:10px;height:10px;border-top:2px solid var(--r);border-right:2px solid var(--r);transform:translateY(-50%) rotate(45deg)}
+@keyframes flujo{to{background-position:28px 0}}
+@keyframes flujo-v{to{background-position:0 28px}}
+.sol{display:flex;gap:16px;align-items:center;background:var(--w);border-radius:18px;padding:16px 22px;box-shadow:var(--sh)}
+.sol .ico{flex:none;width:50px;height:50px;border-radius:14px}
+.sol .ico svg{width:24px;height:24px}
+.sol b{display:block;font-size:17px;line-height:1.3}
+.sol small{display:block;margin-top:2px;font-size:14px;opacity:.7}
+@media(max-width:720px){.fila{grid-template-columns:1fr;justify-items:center}.fase-p{justify-self:center}.flecha{width:2px;height:34px;margin:8px 0 14px;background:repeating-linear-gradient(180deg,var(--r) 0 8px,transparent 8px 14px);background-size:2px 28px;animation-name:flujo-v}.flecha::after{right:auto;top:auto;left:50%;bottom:0;transform:translateX(-50%) rotate(135deg)}.sol{width:100%}}
+
+/* comparativa */
+.comp{margin:clamp(44px,5vw,64px) auto 0;max-width:1000px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.col{border-radius:24px;padding:clamp(24px,3vw,36px)}
+.col h3{font-size:clamp(26px,2.6vw,32px);line-height:1.1;margin-bottom:12px}
+.col ul{list-style:none;margin:0;padding:0}
+.col li{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid;font-size:16.5px;line-height:1.35}
+.col li:first-child{border-top:0}
+.mal{border:1px solid rgba(255,212,238,.22);color:rgba(255,212,238,.78)}
+.mal li{border-color:rgba(255,212,238,.14)}
+.bien{background:var(--p);color:var(--r);box-shadow:0 30px 70px -34px rgba(255,212,238,.5)}
+.bien li{border-color:rgba(70,0,19,.12);font-weight:600}
+.mk{flex:none;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.mk svg{width:14px;height:14px}
+.mal .mk{border:1.5px solid rgba(255,212,238,.4)}
+.bien .mk{background:var(--r);color:var(--p)}
+.anim .bien .mk{transform:scale(0);transition:transform .5s cubic-bezier(.3,1.7,.5,1) calc(var(--d,0s) + .35s)}
+.anim .bien.in .mk{transform:scale(1)}
+@media(max-width:720px){.comp{grid-template-columns:1fr}}
+
+/* aviso de chat en el móvil */
+.pant{position:relative}
+.noti{position:absolute;left:9px;right:9px;top:42px;z-index:2;display:flex;gap:9px;align-items:center;background:var(--w);border-radius:16px;padding:9px 11px;box-shadow:0 16px 30px -12px rgba(70,0,19,.6);animation:noti 8s ease-in-out infinite;opacity:0}
+.noti img{flex:none;width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:50% 15%}
+.noti b{display:block;font-size:11.5px;line-height:1.2}
+.noti span{display:block;font-size:11.5px;line-height:1.3;opacity:.8}
+@keyframes noti{0%,10%{transform:translateY(-130%);opacity:0}18%,72%{transform:none;opacity:1}82%,100%{transform:translateY(-130%);opacity:0}}
+
+/* un mes en el programa */
+.mes{margin-top:18px;background:var(--w);border-radius:24px;padding:clamp(26px,4vw,48px);box-shadow:var(--sh)}
+.mes h3{font-size:clamp(28px,3vw,38px);line-height:1.1}
+.mes>p{margin:10px 0 0;opacity:.8;max-width:620px}
+.cal{margin-top:30px;display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:14px 24px;align-items:center}
+.et{font-weight:600;font-size:15.5px;line-height:1.25}
+.et small{display:block;font-weight:400;opacity:.65;font-size:13.5px;margin-top:2px}
+.sems{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));font:500 13px/1 Jost,sans-serif;opacity:.7}
+.sems span{padding-left:10px}
+.tr{position:relative;height:36px;border-radius:10px;background:linear-gradient(90deg,rgba(70,0,19,.06) 0 calc(25% - 3px),transparent 0 25%,rgba(70,0,19,.06) 0 calc(50% - 3px),transparent 0 50%,rgba(70,0,19,.06) 0 calc(75% - 3px),transparent 0 75%,rgba(70,0,19,.06) 0 calc(100% - 3px),transparent 0)}
+.tr .bar{position:absolute;left:8px;right:8px;top:13px;height:10px;border-radius:999px;background:var(--r)}
+.tr .bar.ch{background:repeating-linear-gradient(90deg,var(--r) 0 12px,transparent 12px 19px)}
+.tr .pt{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--r);animation:late 10s infinite;animation-delay:calc(var(--x) * .1s)}
+.tr .pt.ps{width:22px;height:22px;margin:-11px 0 0 -11px;background:var(--p);border:4px solid var(--r)}
+.tr::after{content:"";position:absolute;top:-4px;bottom:-4px;width:2px;border-radius:2px;background:#c2185b;animation:barrido 10s linear infinite}
+@keyframes barrido{from{left:0}to{left:100%}}
+@keyframes late{0%{transform:scale(1.7);box-shadow:0 0 0 8px rgba(194,24,91,.18)}14%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(194,24,91,0)}}
+@media(max-width:640px){.cal{grid-template-columns:1fr;gap:6px}.cal .vacio{display:none}.et{margin-top:14px}}
+
+/* reseñas en movimiento */
+.filas-r{margin-top:clamp(30px,4vw,48px);display:flex;flex-direction:column;gap:4px}
+.fila-r{overflow:hidden;padding:16px 0 24px;-webkit-mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.fila-r .tira{display:flex;align-items:flex-start;gap:18px;width:max-content;padding-right:18px;animation:desliza 90s linear infinite}
+.fila-r.inv .tira{animation-direction:reverse}
+.fila-r:hover .tira{animation-play-state:paused}
+.fila-r img{flex:none;display:block;width:min(350px,82vw);height:auto;border-radius:18px;background:#fff;padding:14px 16px;box-shadow:var(--sh)}
+
+/* punto que recorre los pasos */
+.pasos-w{position:relative;margin-top:clamp(48px,5vw,68px)}
+.pasos-w .pasos{margin-top:0}
+.viaje{position:absolute;left:22px;right:22px;top:22px;height:0}
+.viaje i{position:absolute;top:0;width:12px;height:12px;margin:-6px;border-radius:50%;background:#fff;box-shadow:0 0 10px 3px var(--p),0 0 26px 8px rgba(255,212,238,.45);animation:viaje 7s ease-in-out infinite}
+@keyframes viaje{0%{left:0;opacity:0}6%,94%{opacity:1}100%{left:100%;opacity:0}}
+.pasos li{z-index:1}
+@media(max-width:900px){.viaje{display:none}}
+
 /* WhatsApp flotante */
 .wa-flot{position:fixed;right:clamp(14px,2vw,24px);bottom:clamp(14px,2vw,24px);z-index:30;width:62px;height:62px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -6px rgba(0,0,0,.45);transition:transform .15s}
 .wa-flot:hover{transform:scale(1.07)}
 .wa-flot svg{width:34px;height:34px}
 
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.giro{display:none}.nodo,.fase .m{animation:none}.btn,.incluye article,.wa-flot{transition:none}.pista{animation:none}.carril{overflow-x:auto;-webkit-mask:none;mask:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.giro,.viaje{display:none}.nodo,.fase .m,.orb,.flecha,.tr .pt,.tr::after,.noti{animation:none}.noti{opacity:1}.btn,.incluye article,.wa-flot{transition:none}.pista,.tira{animation:none}.carril,.fila-r,.cinta{overflow-x:auto;-webkit-mask:none;mask:none}}
 </style>
 <script src="/consent.js" defer></script>
 </head>
@@ -240,7 +327,7 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 </nav>
 
 <header class="hero dk" id="inicio">
-<svg class="aros" viewBox="0 0 100 100" fill="none" stroke="#FFD4EE" aria-hidden="true"><circle cx="50" cy="50" r="22" stroke-opacity="0.16" stroke-width=".12"/><circle cx="50" cy="50" r="30" stroke-opacity="0.12" stroke-width=".12"/><circle cx="50" cy="50" r="38" stroke-opacity="0.09" stroke-width=".12"/><circle cx="50" cy="50" r="46" stroke-opacity="0.06" stroke-width=".12"/></svg>
+<div class="orb o2"></div><div class="orb o1"><i></i><i></i></div><div class="orb o3"><i></i></div>
 <div class="w">
 <p class="tag">ENTRENADORA ONLINE</p>
 <h1>Atracones en pre&shy;menopausia</h1>
@@ -251,19 +338,15 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 </div>
 </header>
 
-<div class="franja">
-<ul>
-<li><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3.5a5.5 5.5 0 0 0-4 9.3V20h7v-2.5h2a2 2 0 0 0 2-2V13l2-.5-1.6-3.2A6 6 0 0 0 9.5 3.5z"/><path d="M9 8.5c.6-1 2.4-1 2.8.3.3 1-1 1.4-1.3 2.2"/></svg></span>Psicóloga en el equipo</li><li><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11"/></svg></span>Entreno y nutrición a tu medida</li><li><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span>Revisiones cada semana</li><li><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span>Todo en tu app</li>
-</ul>
-</div>
+<div class="cinta"><div class="tira"><ul><li>Sin dietas estrictas</li><li>Sin alimentos prohibidos</li><li>Psicóloga en el equipo</li><li>Entreno en casa o en el gimnasio</li><li>Revisiones cada semana</li><li>Todo en tu app</li><li>100 % online</li></ul><ul aria-hidden="true"><li>Sin dietas estrictas</li><li>Sin alimentos prohibidos</li><li>Psicóloga en el equipo</li><li>Entreno en casa o en el gimnasio</li><li>Revisiones cada semana</li><li>Todo en tu app</li><li>100 % online</li></ul></div></div>
 
 <section>
 <div class="w">
 <div class="cab"><h2>¿Te suena algo de esto?</h2></div>
 <div class="frases">
-<figure><p>Te miras al espejo y no te gusta lo que ves.</p></figure><figure><p>Hay días en los que ya no te reconoces.</p></figure><figure><p>La ropa ya no te queda como antes y vestirte se ha convertido en una pelea con el armario.</p></figure><figure><p>Cancelas planes después de un atracón para que nadie vea lo hinchada que estás.</p></figure><figure><p>Comes a escondidas y luego escondes los envases para que nadie se entere.</p></figure><figure><p>Después de cada atracón te prometes que mañana lo compensas.</p></figure>
+<figure class="rv" style="--d:0.00s"><p>Te miras al espejo y no te gusta lo que ves.</p></figure><figure class="rv" style="--d:0.08s"><p>Hay días en los que ya no te reconoces.</p></figure><figure class="rv" style="--d:0.16s"><p>La ropa ya no te queda como antes y vestirte se ha convertido en una pelea con el armario.</p></figure><figure class="rv" style="--d:0.00s"><p>Cancelas planes después de un atracón para que nadie vea lo hinchada que estás.</p></figure><figure class="rv" style="--d:0.08s"><p>Comes a escondidas y luego escondes los envases para que nadie se entere.</p></figure><figure class="rv" style="--d:0.16s"><p>Después de cada atracón te prometes que mañana lo compensas.</p></figure>
 </div>
-<p class="puente">Si te has visto en alguna, no es falta de fuerza de voluntad. <b>Es un bucle, y se puede romper.</b></p>
+<p class="puente rv">Si te has visto en alguna, no es falta de fuerza de voluntad. <b>Es un bucle, y se puede romper.</b></p>
 </div>
 </section>
 
@@ -294,6 +377,32 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 </div>
 </section>
 
+<section class="cl" id="salida">
+<div class="w">
+<div class="cab">
+<h2>Cada fase tiene salida</h2>
+<p class="sub">Por cada paso del bucle, una parte del programa que lo frena.</p>
+</div>
+<div class="salida">
+<div class="fila rv" style="--d:0.0s"><span class="fase-p">Restricción</span><span class="flecha" aria-hidden="true"></span><div class="sol"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v6a2 2 0 0 0 4 0V3M9 3v18"/><path d="M17 21V3c-1.7 1.3-3 3.6-3 7.5 0 .8.6 1.5 1.5 1.5H17"/></svg></div><div><b>Comes suficiente y sin alimentos prohibidos</b><small>Plan nutricional personalizado</small></div></div></div><div class="fila rv" style="--d:0.1s"><span class="fase-p">Atracón</span><span class="flecha" aria-hidden="true"></span><div class="sol"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h8a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H8l-3 2.5V12H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M17 8h3a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v2.5L16 17h-4a2 2 0 0 1-2-2v-1"/></svg></div><div><b>Aprendes a gestionar el hambre emocional</b><small>Sesión mensual con la psicóloga</small></div></div></div><div class="fila rv" style="--d:0.2s"><span class="fase-p">Culpa</span><span class="flecha" aria-hidden="true"></span><div class="sol"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" stroke-width="2.6"/></svg></div><div><b>Dejas de vivirlo sola</b><small>Revisiones cada semana y chat conmigo</small></div></div></div><div class="fila rv" style="--d:0.3s"><span class="fase-p">Compensación</span><span class="flecha" aria-hidden="true"></span><div class="sol"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11"/></svg></div><div><b>Entrenas para ganar fuerza, no para castigarte</b><small>Plan de entrenamiento personalizado</small></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="dk">
+<div class="w">
+<div class="cab">
+<h2>No es otra dieta</h2>
+<p class="sub">Lo que seguramente has probado hasta ahora, frente a lo que hacemos aquí.</p>
+</div>
+<div class="comp">
+<div class="col mal rv"><h3>Una dieta más</h3><ul><li><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Alimentos prohibidos</li><li><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Comer lo mínimo posible</li><li><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Cardio para «quemar» lo que comes</li><li><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Sola con la culpa</li><li><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Un plan genérico</li><li><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span>Te apañas como puedes</li></ul></div>
+<div class="col bien rv" style="--d:.12s"><h3>Adiós Atracones</h3><ul><li style="--d:0.00s"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Sin alimentos prohibidos</li><li style="--d:0.12s"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Comer suficiente para estar bien</li><li style="--d:0.24s"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Fuerza para sentirte fuerte</li><li style="--d:0.36s"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Con psicóloga y otras mujeres como tú</li><li style="--d:0.48s"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Un plan hecho para ti</li><li style="--d:0.60s"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Revisiones cada semana y chat conmigo</li></ul></div>
+</div>
+</div>
+</section>
+
+
 <section id="programa">
 <div class="w">
 <div class="cab">
@@ -301,9 +410,9 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 <p class="sub">Esto es todo lo que incluye Adiós Atracones, mi programa de acompañamiento online.</p>
 </div>
 <div class="incluye">
-<article><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h8a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H8l-3 2.5V12H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M17 8h3a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v2.5L16 17h-4a2 2 0 0 1-2-2v-1"/></svg></div><h3>Sesión mensual grupal con la psicóloga del equipo</h3><p>Cada mes nos conectamos en grupo con la psicóloga del equipo para trabajar un tema relacionado con los atracones, como la culpa, el hambre emocional o la relación con tu cuerpo. Y lo haces junto a otras mujeres que están pasando por lo mismo que tú.</p></article><article><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11"/></svg></div><h3>Planificación de entrenamiento personalizada</h3><p>Un plan hecho para ti, en casa o en el gimnasio. Y no es solo por el físico: el ejercicio reduce la ansiedad, libera endorfinas y mejora el estado de ánimo. Aquí entrenamos para ganar fuerza, nunca para «quemar» lo que comes.</p></article><article><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v6a2 2 0 0 0 4 0V3M9 3v18"/><path d="M17 21V3c-1.7 1.3-3 3.6-3 7.5 0 .8.6 1.5 1.5 1.5H17"/></svg></div><h3>Planificación nutricional personalizada</h3><p>No es una dieta, es un sistema de alimentación flexible y adaptado a tus necesidades, sin alimentos prohibidos. Nos aseguramos de que comas suficiente para mejorar tu relación con la comida y rendir bien en tus entrenamientos. A veces, comer más es mejorar más.</p></article><article><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></div><h3>Revisiones semanales</h3><p>Cada semana medimos cómo evoluciona tu progreso, repasamos qué tal te ha ido y decidimos si hace falta modificar algo del plan o seguimos igual.</p></article><article><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" stroke-width="2.6"/></svg></div><h3>Chat directo en la app</h3><p>Me escribes por el chat de la app para contarme qué tal lo llevas todo. Así puedo hacerte el mejor seguimiento posible y resolver tus dudas sobre la marcha.</p></article><article><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="13" height="12" rx="2"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z"/></svg></div><h3>Corrección de ejercicios</h3><p>Podrás enviarme vídeos entrenando para que te corrija la técnica. Esto influye directamente en tu cambio físico: trabajas el músculo que toca, puedes subir cargas de forma segura y evitas lesiones que te frenen.</p></article>
+<article class="rv" style="--d:0.00s"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h8a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H8l-3 2.5V12H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M17 8h3a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v2.5L16 17h-4a2 2 0 0 1-2-2v-1"/></svg></div><h3>Sesión mensual grupal con la psicóloga del equipo</h3><p>Cada mes nos conectamos en grupo con la psicóloga del equipo para trabajar un tema relacionado con los atracones, como la culpa, el hambre emocional o la relación con tu cuerpo. Y lo haces junto a otras mujeres que están pasando por lo mismo que tú.</p></article><article class="rv" style="--d:0.08s"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11"/></svg></div><h3>Planificación de entrenamiento personalizada</h3><p>Un plan hecho para ti, en casa o en el gimnasio. Y no es solo por el físico: el ejercicio reduce la ansiedad, libera endorfinas y mejora el estado de ánimo. Aquí entrenamos para ganar fuerza, nunca para «quemar» lo que comes.</p></article><article class="rv" style="--d:0.16s"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v6a2 2 0 0 0 4 0V3M9 3v18"/><path d="M17 21V3c-1.7 1.3-3 3.6-3 7.5 0 .8.6 1.5 1.5 1.5H17"/></svg></div><h3>Planificación nutricional personalizada</h3><p>No es una dieta, es un sistema de alimentación flexible y adaptado a tus necesidades, sin alimentos prohibidos. Nos aseguramos de que comas suficiente para mejorar tu relación con la comida y rendir bien en tus entrenamientos. A veces, comer más es mejorar más.</p></article><article class="rv" style="--d:0.00s"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></div><h3>Revisiones semanales</h3><p>Cada semana medimos cómo evoluciona tu progreso, repasamos qué tal te ha ido y decidimos si hace falta modificar algo del plan o seguimos igual.</p></article><article class="rv" style="--d:0.08s"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" stroke-width="2.6"/></svg></div><h3>Chat directo en la app</h3><p>Me escribes por el chat de la app para contarme qué tal lo llevas todo. Así puedo hacerte el mejor seguimiento posible y resolver tus dudas sobre la marcha.</p></article><article class="rv" style="--d:0.16s"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="13" height="12" rx="2"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z"/></svg></div><h3>Corrección de ejercicios</h3><p>Podrás enviarme vídeos entrenando para que te corrija la técnica. Esto influye directamente en tu cambio físico: trabajas el músculo que toca, puedes subir cargas de forma segura y evitas lesiones que te frenen.</p></article>
 </div>
-<div class="app">
+<div class="app rv">
 <div>
 <h3>Todo en una app propia</h3>
 <p>Tienes todo el programa organizado en una sola app, siempre a mano en el móvil:</p>
@@ -311,10 +420,19 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 </div>
 <div class="movil" aria-hidden="true"><div class="pant">
 <span class="isla"></span>
+<div class="noti"><img src="/img/mariam-azul.jpg" alt="" loading="lazy"><div><b>Mariam</b><span>¿Qué tal te ha ido el entreno de hoy?</span></div></div>
 <p class="hola">Hola de nuevo</p>
 <p class="tit">Adiós Atracones</p>
 <ul><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11"/></svg></span><div><b>Plan de entrenamiento</b><small>Rutina de hoy</small></div></li><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v6a2 2 0 0 0 4 0V3M9 3v18"/><path d="M17 21V3c-1.7 1.3-3 3.6-3 7.5 0 .8.6 1.5 1.5 1.5H17"/></svg></span><div><b>Plan nutricional</b><small>Tu menú flexible</small></div></li><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span><div><b>Revisiones</b><small>Esta semana</small></div></li><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" stroke-width="2.6"/></svg></span><div><b>Chat conmigo</b><small>Escríbeme</small></div></li></ul>
 </div></div>
+</div>
+<div class="mes rv">
+<h3>Así es un mes en el programa</h3>
+<p>Tu plan está siempre contigo, y nosotras también.</p>
+<div class="cal">
+<span class="vacio"></span><div class="sems" aria-hidden="true"><span>Semana 1</span><span>Semana 2</span><span>Semana 3</span><span>Semana 4</span></div>
+<div class="et">Plan de entrenamiento<small>siempre en la app</small></div><div class="tr" aria-hidden="true"><i class="bar"></i></div><div class="et">Plan nutricional<small>siempre en la app</small></div><div class="tr" aria-hidden="true"><i class="bar"></i></div><div class="et">Chat conmigo<small>cuando lo necesites</small></div><div class="tr" aria-hidden="true"><i class="bar ch"></i></div><div class="et">Revisión<small>una cada semana</small></div><div class="tr" aria-hidden="true"><i class="pt" style="left:12.5%;--x:12.5"></i><i class="pt" style="left:37.5%;--x:37.5"></i><i class="pt" style="left:62.5%;--x:62.5"></i><i class="pt" style="left:87.5%;--x:87.5"></i></div><div class="et">Sesión con la psicóloga<small>una vez al mes, en grupo</small></div><div class="tr" aria-hidden="true"><i class="pt ps" style="left:62.5%;--x:62.5"></i></div>
+</div>
 </div>
 <div class="cta"><a class="btn wa" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/></svg>Quiero más información</a></div>
 </div>
@@ -342,27 +460,9 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 <h2>Lo que dicen mis alumnas</h2>
 <p class="nota-g"><span class="estrellas" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></span><span><b>20 reseñas de 5 estrellas</b> en Google</span></p>
 </div>
-<div class="resenas">
-<img src="/img/resenas/01.webp" width="946" height="647" alt="Reseña de 5 estrellas de Almudena Martín Lago: «Súper contenta con todo el proceso y cuidado de mariam y sus chicas, son un pilar fundamental no sólo como entrenadoras si no también que hacen de amigas y el apoyo incondicional que te dan es brutal. He conseguido un cambio increíble gracias a todo el proceso con ellas. Indiscutiblemente recomendada 100%100»" loading="lazy">
-<img src="/img/resenas/02.webp" width="946" height="468" alt="Reseña de 5 estrellas de Saray Herrera Herrera: «De las mejores que conozco! Super flexible el plan nutricional, el equipo esta siempre super atento a cualquier cosa que necesites o cambios que haga falta hacer, etc. Muy recomendada»" loading="lazy">
-<img src="/img/resenas/07.webp" width="946" height="308" alt="Reseña de 5 estrellas de Paula sequera Callejo: «Son un equipo increíble y todo lo que facilitan y ayudan es de agradecer siempre»" loading="lazy">
-<img src="/img/resenas/04.webp" width="946" height="683" alt="Reseña de 5 estrellas de Eva Sevilla: «Ha sido una experiencia increíble. El trabajo que hacen para que mejores día a día no tiene precio. Me han hecho cambiar todos mis conceptos de ir al gimnasio, adelgazar y comer sano sin pasar hambre. A demás, y lo mas fascinante, es que han conseguido que aprenda a tener rutinas saludables. Si estáis dudando en empezar un cambio físico os lo recomiendo muchisimo!»" loading="lazy">
-<img src="/img/resenas/03.webp" width="946" height="470" alt="Reseña de 5 estrellas de Laia Font: «Para iniciarse esta muy bien. Te da un servicio muy completo y contacto constante. Te sientes acompañada en todo momento, y no hay presiones, priorizan la salud mental a toda costa y se agradece mucho!»" loading="lazy">
-<img src="/img/resenas/09.webp" width="946" height="287" alt="Reseña de 5 estrellas de Mari Carmen Barroso: «Me vino muy bien para empezar a ir al gimnasio, gracias!»" loading="lazy">
-<img src="/img/resenas/06.webp" width="946" height="635" alt="Reseña de 5 estrellas de Lucia Hurtado marcos: «El servicio que ofrecen es increíble en todos los aspectos, a nivel de entretenimiento, la forma de poder aprender a comer lo que quieras y seguir consiguiendo cambios y sobretodo, la ayuda a nivel mental, que muchas veces es imprescindible. Cabe destacar la atención y el seguimiento diario, han sido estupendos.»" loading="lazy">
-<img src="/img/resenas/05.webp" width="946" height="356" alt="Reseña de 5 estrellas de Veronica Sierra: «Un equipo fantástico con el que ir de la mano durante el proceso. Muy agradecida con el cariño el trato y los resultados.»" loading="lazy">
-<img src="/img/resenas/08.webp" width="946" height="405" alt="Reseña de 5 estrellas de Mara López Gomez-Pimpollo: «Es una entrenadora fantástica no solo me ayudó a bajar de peso si no que fue también una gran amiga y como te ayuda en todo es fantástica»" loading="lazy">
-<img src="/img/resenas/10.webp" width="946" height="530" alt="Reseña de 5 estrellas de Nerea de Diego: «Increíble! Las entrenadoras están muy pendientes de ti y ante cualquier problema/duda siempre están dispuestas a ayudarte! Al final de todo, aprendes un montón. Muchísimas gracias por todo a Miriam y Mariam!»" loading="lazy">
-<img src="/img/resenas/11.webp" width="946" height="299" alt="Reseña de 5 estrellas de Ines Alvarez Benito: «Marian es un amor y se preocupa mucho por sus clientas!! Y Miriam igual! Son top»" loading="lazy">
-<img src="/img/resenas/12.webp" width="946" height="518" alt="Reseña de 5 estrellas de salma outmani: «entrenadora 100% recomendada, ejercicios y dieta personalizados a tus necesidades y situación. te mantiene disciplinada y motivada ayudándote en todo lo que puede así que 0 quejas.»" loading="lazy">
-<img src="/img/resenas/13.webp" width="946" height="576" alt="Reseña de 5 estrellas de Nerea Calduch: «Las mejores profesionales para ayudarte durante este proceso, he tenido la oportunidad de conocerlas y como trabajadoras son muy buenas pero como personas dos soles. Han hecho que crea en mí y que consiga resultados que antes no conseguía, muchas gracias chicas»" loading="lazy">
-<img src="/img/resenas/14.webp" width="946" height="365" alt="Reseña de 5 estrellas de Maitane Eizmendi Nogales: «Su manera de funcionar es genial he esta super contenta y he aprendido muchisimo. Julia y Mariam majisimas y muy atentas»" loading="lazy">
-<img src="/img/resenas/15.webp" width="946" height="425" alt="Reseña de 5 estrellas de Lydia Alarcón: «Me ha encantado trabajar con ellas. Mariam es increíble. Estamos siempre en contacto y hacen que tu nueva vida sea muy fácil. ¡Volveré en cuanto pueda!»" loading="lazy">
-<img src="/img/resenas/16.webp" width="946" height="354" alt="Reseña de 5 estrellas de Sofia Ayensa Lahera: «Me ha ayudado un montón, es super trabajadora, cercana y cariñosa. Se nota que ayudar a los demás es su pasión»" loading="lazy">
-<img src="/img/resenas/17.webp" width="946" height="336" alt="Reseña de 5 estrellas de Zaira García: «Después de 9 meses con el plan de entrenamiento y el plan de nutrición estoy contenta con los resultados»" loading="lazy">
-<img src="/img/resenas/18.webp" width="946" height="700" alt="Reseña de 5 estrellas de Andrea CM: «Son un equipo fantástico y muy organizado. También muy cercanas, te ayudan con cualquier duda que tengas casi 24/7 y están pendientes de ti y de tu seguimiento, además te animan un montón y eso se agradece. El programa está genial y merece muchísimo la pena por todas las herramientas que te proporcionan y por el buen trato que te dan. Repetiría mil veces»" loading="lazy">
-<img src="/img/resenas/19.webp" width="946" height="357" alt="Reseña de 5 estrellas de Laura Reverté: «El plan de alimentacion es perfecto ademas no passa hambre. El entereno tambien ademas que te resuelven las dudas que tengas.»" loading="lazy">
-<img src="/img/resenas/20.webp" width="946" height="234" alt="Reseña de 5 estrellas de aalbaa 26: «Muy atentas y profesionales»" loading="lazy">
+<div class="filas-r">
+<div class="fila-r"><div class="tira"><img src="/img/resenas/01.webp" width="946" height="647" alt="Reseña de 5 estrellas de Almudena Martín Lago: «Súper contenta con todo el proceso y cuidado de mariam y sus chicas, son un pilar fundamental no sólo como entrenadoras si no también que hacen de amigas y el apoyo incondicional que te dan es brutal. He conseguido un cambio increíble gracias a todo el proceso con ellas. Indiscutiblemente recomendada 100%100»" loading="lazy"><img src="/img/resenas/02.webp" width="946" height="468" alt="Reseña de 5 estrellas de Saray Herrera Herrera: «De las mejores que conozco! Super flexible el plan nutricional, el equipo esta siempre super atento a cualquier cosa que necesites o cambios que haga falta hacer, etc. Muy recomendada»" loading="lazy"><img src="/img/resenas/07.webp" width="946" height="308" alt="Reseña de 5 estrellas de Paula sequera Callejo: «Son un equipo increíble y todo lo que facilitan y ayudan es de agradecer siempre»" loading="lazy"><img src="/img/resenas/04.webp" width="946" height="683" alt="Reseña de 5 estrellas de Eva Sevilla: «Ha sido una experiencia increíble. El trabajo que hacen para que mejores día a día no tiene precio. Me han hecho cambiar todos mis conceptos de ir al gimnasio, adelgazar y comer sano sin pasar hambre. A demás, y lo mas fascinante, es que han conseguido que aprenda a tener rutinas saludables. Si estáis dudando en empezar un cambio físico os lo recomiendo muchisimo!»" loading="lazy"><img src="/img/resenas/03.webp" width="946" height="470" alt="Reseña de 5 estrellas de Laia Font: «Para iniciarse esta muy bien. Te da un servicio muy completo y contacto constante. Te sientes acompañada en todo momento, y no hay presiones, priorizan la salud mental a toda costa y se agradece mucho!»" loading="lazy"><img src="/img/resenas/09.webp" width="946" height="287" alt="Reseña de 5 estrellas de Mari Carmen Barroso: «Me vino muy bien para empezar a ir al gimnasio, gracias!»" loading="lazy"><img src="/img/resenas/06.webp" width="946" height="635" alt="Reseña de 5 estrellas de Lucia Hurtado marcos: «El servicio que ofrecen es increíble en todos los aspectos, a nivel de entretenimiento, la forma de poder aprender a comer lo que quieras y seguir consiguiendo cambios y sobretodo, la ayuda a nivel mental, que muchas veces es imprescindible. Cabe destacar la atención y el seguimiento diario, han sido estupendos.»" loading="lazy"><img src="/img/resenas/05.webp" width="946" height="356" alt="Reseña de 5 estrellas de Veronica Sierra: «Un equipo fantástico con el que ir de la mano durante el proceso. Muy agradecida con el cariño el trato y los resultados.»" loading="lazy"><img src="/img/resenas/08.webp" width="946" height="405" alt="Reseña de 5 estrellas de Mara López Gomez-Pimpollo: «Es una entrenadora fantástica no solo me ayudó a bajar de peso si no que fue también una gran amiga y como te ayuda en todo es fantástica»" loading="lazy"><img src="/img/resenas/10.webp" width="946" height="530" alt="Reseña de 5 estrellas de Nerea de Diego: «Increíble! Las entrenadoras están muy pendientes de ti y ante cualquier problema/duda siempre están dispuestas a ayudarte! Al final de todo, aprendes un montón. Muchísimas gracias por todo a Miriam y Mariam!»" loading="lazy"><img src="/img/resenas/01.webp" width="946" height="647" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/02.webp" width="946" height="468" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/07.webp" width="946" height="308" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/04.webp" width="946" height="683" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/03.webp" width="946" height="470" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/09.webp" width="946" height="287" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/06.webp" width="946" height="635" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/05.webp" width="946" height="356" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/08.webp" width="946" height="405" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/10.webp" width="946" height="530" alt="" aria-hidden="true" loading="lazy"></div></div>
+<div class="fila-r inv"><div class="tira"><img src="/img/resenas/11.webp" width="946" height="299" alt="Reseña de 5 estrellas de Ines Alvarez Benito: «Marian es un amor y se preocupa mucho por sus clientas!! Y Miriam igual! Son top»" loading="lazy"><img src="/img/resenas/12.webp" width="946" height="518" alt="Reseña de 5 estrellas de salma outmani: «entrenadora 100% recomendada, ejercicios y dieta personalizados a tus necesidades y situación. te mantiene disciplinada y motivada ayudándote en todo lo que puede así que 0 quejas.»" loading="lazy"><img src="/img/resenas/13.webp" width="946" height="576" alt="Reseña de 5 estrellas de Nerea Calduch: «Las mejores profesionales para ayudarte durante este proceso, he tenido la oportunidad de conocerlas y como trabajadoras son muy buenas pero como personas dos soles. Han hecho que crea en mí y que consiga resultados que antes no conseguía, muchas gracias chicas»" loading="lazy"><img src="/img/resenas/14.webp" width="946" height="365" alt="Reseña de 5 estrellas de Maitane Eizmendi Nogales: «Su manera de funcionar es genial he esta super contenta y he aprendido muchisimo. Julia y Mariam majisimas y muy atentas»" loading="lazy"><img src="/img/resenas/15.webp" width="946" height="425" alt="Reseña de 5 estrellas de Lydia Alarcón: «Me ha encantado trabajar con ellas. Mariam es increíble. Estamos siempre en contacto y hacen que tu nueva vida sea muy fácil. ¡Volveré en cuanto pueda!»" loading="lazy"><img src="/img/resenas/16.webp" width="946" height="354" alt="Reseña de 5 estrellas de Sofia Ayensa Lahera: «Me ha ayudado un montón, es super trabajadora, cercana y cariñosa. Se nota que ayudar a los demás es su pasión»" loading="lazy"><img src="/img/resenas/17.webp" width="946" height="336" alt="Reseña de 5 estrellas de Zaira García: «Después de 9 meses con el plan de entrenamiento y el plan de nutrición estoy contenta con los resultados»" loading="lazy"><img src="/img/resenas/18.webp" width="946" height="700" alt="Reseña de 5 estrellas de Andrea CM: «Son un equipo fantástico y muy organizado. También muy cercanas, te ayudan con cualquier duda que tengas casi 24/7 y están pendientes de ti y de tu seguimiento, además te animan un montón y eso se agradece. El programa está genial y merece muchísimo la pena por todas las herramientas que te proporcionan y por el buen trato que te dan. Repetiría mil veces»" loading="lazy"><img src="/img/resenas/19.webp" width="946" height="357" alt="Reseña de 5 estrellas de Laura Reverté: «El plan de alimentacion es perfecto ademas no passa hambre. El entereno tambien ademas que te resuelven las dudas que tengas.»" loading="lazy"><img src="/img/resenas/20.webp" width="946" height="234" alt="Reseña de 5 estrellas de aalbaa 26: «Muy atentas y profesionales»" loading="lazy"><img src="/img/resenas/11.webp" width="946" height="299" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/12.webp" width="946" height="518" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/13.webp" width="946" height="576" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/14.webp" width="946" height="365" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/15.webp" width="946" height="425" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/16.webp" width="946" height="354" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/17.webp" width="946" height="336" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/18.webp" width="946" height="700" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/19.webp" width="946" height="357" alt="" aria-hidden="true" loading="lazy"><img src="/img/resenas/20.webp" width="946" height="234" alt="" aria-hidden="true" loading="lazy"></div></div>
 </div>
 <div class="cta"><a class="btn wa" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/></svg>Quiero más información</a></div>
 </div>
@@ -386,9 +486,12 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 <h2>¿Cómo empezamos?</h2>
 <p class="sub">Sin compromiso. Primero hablamos y luego decides.</p>
 </div>
+<div class="pasos-w">
+<span class="viaje" aria-hidden="true"><i></i></span>
 <ol class="pasos">
-<li><b>Me escribes por WhatsApp</b><p>Cuéntame un poco cómo estás y qué te gustaría cambiar.</p></li><li><b>Hablamos de tu caso</b><p>Te haré algunas preguntas sobre tu día a día, tus atracones y cómo te sientes.</p></li><li><b>Te explico el programa</b><p>Te cuento cómo trabajaríamos y cómo lo adaptamos a tu vida.</p></li><li><b>Tú decides</b><p>Si te encaja, empezamos. Si no, no pasa nada.</p></li>
+<li class="rv" style="--d:0.0s"><b>Me escribes por WhatsApp</b><p>Cuéntame un poco cómo estás y qué te gustaría cambiar.</p></li><li class="rv" style="--d:0.1s"><b>Hablamos de tu caso</b><p>Te haré algunas preguntas sobre tu día a día, tus atracones y cómo te sientes.</p></li><li class="rv" style="--d:0.2s"><b>Te explico el programa</b><p>Te cuento cómo trabajaríamos y cómo lo adaptamos a tu vida.</p></li><li class="rv" style="--d:0.3s"><b>Tú decides</b><p>Si te encaja, empezamos. Si no, no pasa nada.</p></li>
 </ol>
+</div>
 <div class="empezar-cta">
 <p class="info">Al darle al botón se abre WhatsApp con un mensaje ya escrito. Solo tienes que enviarlo.</p>
 <a class="btn wa" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2a8.5 8.5 0 1 1 15.8-4.3z"/></svg>Quiero más información</a>
@@ -432,6 +535,11 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 {
 const WA='https://wa.me/34691030827?text='+encodeURIComponent('¡Hola Mariam! Me gustaría tener más información sobre Adiós Atracones para la premenopausia.');
 document.querySelectorAll('a.wa').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener';a.addEventListener('click',()=>{if(window.fbq)fbq('track','Contact');if(window.gtag)gtag('event','contacto_whatsapp')})});
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+document.documentElement.classList.add('anim');
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}
 }
 </script>
 </body>
